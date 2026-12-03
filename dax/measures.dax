@@ -216,6 +216,42 @@ DIVIDE ( [Fatal Accidents], CALCULATE ( [Fatal Accidents], ALLSELECTED ( DimFlig
 // Format: 0.0%
 
 
+Accidents (Top N makes) =
+// Bar-chart helper: returns accidents only for manufacturers inside the Top N (blank rows drop out of the visual)
+IF ( [Top N Filter (Accidents)] = 1, [Accidents] )
+// Format: #,0
+
+Fatal Accident Rate % (min sample) =
+// Rate shown only for groups with at least 'Min Accidents' accidents, so tiny samples don't top the ranking
+IF ( [Accidents] >= SELECTEDVALUE ( 'Min Accidents'[Min Accidents], 100 ), [Fatal Accident Rate %] )
+// Format: 0.0%
+
+
+// -- Folder: 8 Geography -------------------------------------------------------
+
+Avg Latitude =
+CALCULATE (
+    AVERAGE ( FactEvent[latitude] ),
+    CROSSFILTER ( FactAircraft[event_key], FactEvent[event_key], BOTH )
+)
+// Format: 0.00
+
+Avg Longitude =
+CALCULATE (
+    AVERAGE ( FactEvent[longitude] ),
+    CROSSFILTER ( FactAircraft[event_key], FactEvent[event_key], BOTH )
+)
+// Format: 0.00
+
+Coordinates Coverage % =
+// Share of events in view that carry latitude/longitude (shown in the Geography subtitle)
+DIVIDE (
+    CALCULATE ( [Events], NOT ISBLANK ( FactEvent[latitude] ) ),
+    [Events]
+)
+// Format: 0.0%
+
+
 // -- Folder: 7 Labels ----------------------------------------------------------
 
 Title – Window =

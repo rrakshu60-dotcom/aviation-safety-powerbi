@@ -1,0 +1,128 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "name": "382b439e766687581a0c",
+  "position": {
+    "x": 644,
+    "y": 76,
+    "z": 5000,
+    "width": 620,
+    "height": 380,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimAircraft"
+                    }
+                  },
+                  "Property": "make"
+                }
+              },
+              "queryRef": "DimAircraft.make",
+              "nativeQueryRef": "make"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Accidents"
+                }
+              },
+              "queryRef": "_Measures.Accidents",
+              "nativeQueryRef": "Accidents"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Fatal Accident Rate %"
+                }
+              },
+              "queryRef": "_Measures.Fatal Accident Rate %",
+              "nativeQueryRef": "Fatal Accident Rate %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Make Rank (Accidents)"
+                }
+              },
+              "queryRef": "_Measures.Make Rank (Accidents)",
+              "nativeQueryRef": "Make Rank (Accidents)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Make Rank (Fatal Rate)"
+                }
+              },
+              "queryRef": "_Measures.Make Rank (Fatal Rate)",
+              "nativeQueryRef": "Make Rank (Fatal Rate)"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Manufacturer ranking'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Table of manufacturers with accidents, fatal rate and ranks'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

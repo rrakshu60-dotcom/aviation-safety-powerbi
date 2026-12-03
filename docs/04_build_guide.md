@@ -1,7 +1,10 @@
-# Build guide (Power BI Desktop, ~45 min)
+# Build guide (Power BI Desktop)
 
-The `.pbix` is a binary produced by Power BI Desktop on Windows; everything needed to rebuild it is version-controlled
-as text (SQL, M, DAX, theme, config). Save your build as **`report/AviationSafety.pbip`** (Power BI Project — git-diffable).
+**Fastest path (about 2 minutes):** open the generated project `report/AviationSafety.pbip`, set `ProjectFolder`, then
+Refresh. See [`report/README.md`](../report/README.md). `python report/build_pbip.py` regenerates it from the sources below.
+
+The manual steps below document how the same model and report are assembled by hand in Power BI Desktop (about 45 minutes).
+Use them to understand each design choice, or to rebuild the report in another tool.
 
 1. `pip install -r requirements.txt` then `python run_all.py --download` (or place `AviationData.csv` in `data/raw/`).
 2. Power BI Desktop → File → Options → Current file → Data load → untick *Auto date/time*.

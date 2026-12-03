@@ -1,0 +1,212 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "name": "51d1a93995f8c041bb6b",
+  "position": {
+    "x": 16,
+    "y": 16,
+    "z": 1000,
+    "width": 1248,
+    "height": 140,
+    "tabOrder": 1000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactEvent"
+                    }
+                  },
+                  "Property": "event_id"
+                }
+              },
+              "queryRef": "FactEvent.event_id",
+              "nativeQueryRef": "event_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactEvent"
+                    }
+                  },
+                  "Property": "investigation_type"
+                }
+              },
+              "queryRef": "FactEvent.investigation_type",
+              "nativeQueryRef": "investigation_type"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactEvent"
+                    }
+                  },
+                  "Property": "weather_condition"
+                }
+              },
+              "queryRef": "FactEvent.weather_condition",
+              "nativeQueryRef": "weather_condition"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactEvent"
+                    }
+                  },
+                  "Property": "fatal_injuries"
+                }
+              },
+              "queryRef": "FactEvent.fatal_injuries",
+              "nativeQueryRef": "fatal_injuries"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactEvent"
+                    }
+                  },
+                  "Property": "serious_injuries"
+                }
+              },
+              "queryRef": "FactEvent.serious_injuries",
+              "nativeQueryRef": "serious_injuries"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactEvent"
+                    }
+                  },
+                  "Property": "minor_injuries"
+                }
+              },
+              "queryRef": "FactEvent.minor_injuries",
+              "nativeQueryRef": "minor_injuries"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactEvent"
+                    }
+                  },
+                  "Property": "uninjured"
+                }
+              },
+              "queryRef": "FactEvent.uninjured",
+              "nativeQueryRef": "uninjured"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactEvent"
+                    }
+                  },
+                  "Property": "highest_injury"
+                }
+              },
+              "queryRef": "FactEvent.highest_injury",
+              "nativeQueryRef": "highest_injury"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimDate"
+                    }
+                  },
+                  "Property": "date"
+                }
+              },
+              "queryRef": "DimDate.date",
+              "nativeQueryRef": "date"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimLocation"
+                    }
+                  },
+                  "Property": "location"
+                }
+              },
+              "queryRef": "DimLocation.location",
+              "nativeQueryRef": "location"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimLocation"
+                    }
+                  },
+                  "Property": "country"
+                }
+              },
+              "queryRef": "DimLocation.country",
+              "nativeQueryRef": "country"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Event'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Table with the selected event''s date, location and injuries'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

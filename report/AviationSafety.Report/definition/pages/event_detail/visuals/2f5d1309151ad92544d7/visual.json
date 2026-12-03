@@ -1,0 +1,184 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "name": "2f5d1309151ad92544d7",
+  "position": {
+    "x": 16,
+    "y": 168,
+    "z": 2000,
+    "width": 1248,
+    "height": 536,
+    "tabOrder": 2000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactAircraft"
+                    }
+                  },
+                  "Property": "accident_number"
+                }
+              },
+              "queryRef": "FactAircraft.accident_number",
+              "nativeQueryRef": "accident_number"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactAircraft"
+                    }
+                  },
+                  "Property": "registration"
+                }
+              },
+              "queryRef": "FactAircraft.registration",
+              "nativeQueryRef": "registration"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimAircraft"
+                    }
+                  },
+                  "Property": "make"
+                }
+              },
+              "queryRef": "DimAircraft.make",
+              "nativeQueryRef": "make"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimAircraft"
+                    }
+                  },
+                  "Property": "model"
+                }
+              },
+              "queryRef": "DimAircraft.model",
+              "nativeQueryRef": "model"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimAircraft"
+                    }
+                  },
+                  "Property": "aircraft_category"
+                }
+              },
+              "queryRef": "DimAircraft.aircraft_category",
+              "nativeQueryRef": "aircraft_category"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactAircraft"
+                    }
+                  },
+                  "Property": "aircraft_damage"
+                }
+              },
+              "queryRef": "FactAircraft.aircraft_damage",
+              "nativeQueryRef": "aircraft_damage"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimFlightContext"
+                    }
+                  },
+                  "Property": "phase_of_flight"
+                }
+              },
+              "queryRef": "DimFlightContext.phase_of_flight",
+              "nativeQueryRef": "phase_of_flight"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DimFlightContext"
+                    }
+                  },
+                  "Property": "purpose_of_flight"
+                }
+              },
+              "queryRef": "DimFlightContext.purpose_of_flight",
+              "nativeQueryRef": "purpose_of_flight"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "FactAircraft"
+                    }
+                  },
+                  "Property": "air_carrier"
+                }
+              },
+              "queryRef": "FactAircraft.air_carrier",
+              "nativeQueryRef": "air_carrier"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Aircraft involved'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Table of every aircraft involved in the selected event'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

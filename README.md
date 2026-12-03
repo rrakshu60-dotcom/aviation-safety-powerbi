@@ -2,7 +2,7 @@
 
 **A config-driven Power BI solution on the real NTSB aviation accident database (Kaggle, 88,889 records, 1948–2022):**
 requirements → Python/SQL ETL with a data-quality gate → star schema with two fact grains → config-driven Power Query →
-36 DAX measures → 5-page dashboard design → auto-generated insights and KPI reconciliation → 12 automated tests.
+41 DAX measures → **ready-to-open Power BI project** (5 pages + drill-through) → auto-generated insights and KPI reconciliation → 17 automated tests.
 
 > **Business question:** *Is aviation getting safer — and which conditions turn an accident into a fatal one?*
 
@@ -13,6 +13,13 @@ requirements → Python/SQL ETL with a data-quality gate → star schema with tw
 | ![Risk factors](preview/page2_risk_factors.png) | ![Data quality](preview/page3_data_quality.png) |
 
 <sub>Previews are rendered from the warehouse with the same KPI definitions as the DAX (`preview/render_preview.py`).</sub>
+
+## Open the Power BI report
+[`report/AviationSafety.pbip`](report) is a complete Power BI Project: star-schema model, Power Query, all measures,
+What-If parameters, row-level security, theme, and 5 report pages plus a drill-through page. Open it in Power BI
+Desktop, set the `ProjectFolder` parameter to your clone, and click **Refresh**. *File → Save as* produces a `.pbix`.
+The project is generated from the repo's own SQL output, M scripts and DAX library by `report/build_pbip.py`, and is
+validated against Microsoft's published report schemas. Step-by-step instructions are in [`report/README.md`](report/README.md).
 
 ## Key findings
 *Auto-generated from the data by `python -m analysis.report` — see [`docs/insights.md`](docs/insights.md).*
@@ -43,14 +50,14 @@ different analysis window — each handled by config alone, while a missing requ
 
 | Skill (job requirement) | Evidence |
 |---|---|
-| **Power BI dashboards** | 5-page design spec [`docs/03_dashboard_design.md`](docs/03_dashboard_design.md), accessible theme, previews |
+| **Power BI dashboards** | ready-to-open [`report/AviationSafety.pbip`](report) (5 pages + drill-through), design spec [`docs/03_dashboard_design.md`](docs/03_dashboard_design.md), accessible theme, previews |
 | **DAX** | [`dax/measures.dax`](dax/measures.dax) — CROSSFILTER inside measures for a two-fact model, time intelligence (SAMEPERIODLASTYEAR, DATESINPERIOD rolling 5-yr), RANKX with a minimum-sample What-If, TOPN, data-driven targets via LOOKUPVALUE, relative-risk measure, dynamic titles & narrative headline, field parameter, RLS |
 | **Power Query** | [`powerquery/`](powerquery) — parameterised project folder, JSON settings, config-driven rename / clean / case / value-map / multi-format date parsing, typing by naming convention, custom functions |
 | **Data modelling** | [`docs/02_data_model.md`](docs/02_data_model.md) — star schema, event vs aircraft grain, junk dimensions, "Not reported" members, single-direction relationships |
 | **SQL / ETL** | [`sql/01_star_schema.sql`](sql/01_star_schema.sql) (recursive CTE date dim, window functions, grain-aware aggregation), [`etl/`](etl) extract → conform → load → validate → export, data-quality gate that blocks bad refreshes |
 | **Requirements gathering** | [`docs/01_requirements.md`](docs/01_requirements.md) — stakeholder questions → traceability matrix → KPI dictionary |
 | **Maintaining & refreshing** | [`docs/05_runbook.md`](docs/05_runbook.md), `run_all.py`, Kaggle downloader |
-| **Accuracy** | [`docs/kpi_reconciliation.md`](docs/kpi_reconciliation.md) (independent pandas re-computation), 12 pytest tests |
+| **Accuracy** | [`docs/kpi_reconciliation.md`](docs/kpi_reconciliation.md) (independent pandas re-computation), 17 pytest tests incl. Power BI project consistency |
 | **Documentation** | this README, build guide, insights |
 
 ## Data-quality issues found in the real data (and fixed by config)
@@ -84,10 +91,11 @@ config/      settings.json · column_map.csv · value_maps.csv · targets.csv ·
 etl/         config loader · extract/conform · build_warehouse orchestrator
 sql/         01 star schema · 02 data-quality checks
 powerquery/  config-driven M scripts          dax/  measures.dax
+report/      AviationSafety.pbip (Power BI Project) + build_pbip.py generator
 analysis/    independent KPI calc + auto-generated insights      preview/  page renders
 docs/        requirements · data model · dashboard design · build guide · runbook · insights · reconciliation · theme
 data/        raw/ (download) · sample/ (test fixture) · warehouse/ (curated CSVs for Power BI)
-tests/       12 pytest tests
+tests/       17 pytest tests (pipeline + Power BI project consistency)
 ```
 
 **Data:** [NTSB aviation accident database via Kaggle](https://www.kaggle.com/datasets/yassereleraky/aviation-accident-ntsb) — CC0 Public Domain.

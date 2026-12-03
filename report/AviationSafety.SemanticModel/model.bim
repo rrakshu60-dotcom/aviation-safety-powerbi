@@ -1,0 +1,1320 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "DimDate",
+        "columns": [
+          {
+            "name": "date_key",
+            "dataType": "int64",
+            "sourceColumn": "date_key",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "date",
+            "dataType": "dateTime",
+            "sourceColumn": "date",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd",
+            "isKey": true
+          },
+          {
+            "name": "year",
+            "dataType": "int64",
+            "sourceColumn": "year",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "decade",
+            "dataType": "int64",
+            "sourceColumn": "decade",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_no",
+            "dataType": "int64",
+            "sourceColumn": "month_no",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "month_name",
+            "dataType": "string",
+            "sourceColumn": "month_name",
+            "summarizeBy": "none",
+            "sortByColumn": "month_no"
+          },
+          {
+            "name": "quarter",
+            "dataType": "string",
+            "sourceColumn": "quarter",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "season",
+            "dataType": "string",
+            "sourceColumn": "season",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "weekday_no",
+            "dataType": "int64",
+            "sourceColumn": "weekday_no",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "weekday_name",
+            "dataType": "string",
+            "sourceColumn": "weekday_name",
+            "summarizeBy": "none",
+            "sortByColumn": "weekday_no"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimDate",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let Source = fnLoadWarehouseTable(\"dim_date\") in Source"
+              ]
+            }
+          }
+        ],
+        "dataCategory": "Time"
+      },
+      {
+        "name": "DimLocation",
+        "columns": [
+          {
+            "name": "location_key",
+            "dataType": "int64",
+            "sourceColumn": "location_key",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "country",
+            "dataType": "string",
+            "sourceColumn": "country",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "state_code",
+            "dataType": "string",
+            "sourceColumn": "state_code",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "location",
+            "dataType": "string",
+            "sourceColumn": "location",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "domestic_flag",
+            "dataType": "string",
+            "sourceColumn": "domestic_flag",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimLocation",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let Source = fnLoadWarehouseTable(\"dim_location\") in Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimAircraft",
+        "columns": [
+          {
+            "name": "aircraft_key",
+            "dataType": "int64",
+            "sourceColumn": "aircraft_key",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "make",
+            "dataType": "string",
+            "sourceColumn": "make",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "model",
+            "dataType": "string",
+            "sourceColumn": "model",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "aircraft_category",
+            "dataType": "string",
+            "sourceColumn": "aircraft_category",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "engine_type",
+            "dataType": "string",
+            "sourceColumn": "engine_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "number_of_engines",
+            "dataType": "int64",
+            "sourceColumn": "number_of_engines",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "build_type",
+            "dataType": "string",
+            "sourceColumn": "build_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "engines_band",
+            "dataType": "string",
+            "sourceColumn": "engines_band",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimAircraft",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let Source = fnLoadWarehouseTable(\"dim_aircraft\") in Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "DimFlightContext",
+        "columns": [
+          {
+            "name": "context_key",
+            "dataType": "int64",
+            "sourceColumn": "context_key",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "phase_of_flight",
+            "dataType": "string",
+            "sourceColumn": "phase_of_flight",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "purpose_of_flight",
+            "dataType": "string",
+            "sourceColumn": "purpose_of_flight",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "weather_condition",
+            "dataType": "string",
+            "sourceColumn": "weather_condition",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "far_description",
+            "dataType": "string",
+            "sourceColumn": "far_description",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "schedule",
+            "dataType": "string",
+            "sourceColumn": "schedule",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "operation_class",
+            "dataType": "string",
+            "sourceColumn": "operation_class",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DimFlightContext",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let Source = fnLoadWarehouseTable(\"dim_flight_context\") in Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactEvent",
+        "columns": [
+          {
+            "name": "event_key",
+            "dataType": "int64",
+            "sourceColumn": "event_key",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "event_id",
+            "dataType": "string",
+            "sourceColumn": "event_id",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "date_key",
+            "dataType": "int64",
+            "sourceColumn": "date_key",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "location_key",
+            "dataType": "int64",
+            "sourceColumn": "location_key",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "investigation_type",
+            "dataType": "string",
+            "sourceColumn": "investigation_type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "weather_condition",
+            "dataType": "string",
+            "sourceColumn": "weather_condition",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "latitude",
+            "dataType": "double",
+            "sourceColumn": "latitude",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "longitude",
+            "dataType": "double",
+            "sourceColumn": "longitude",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "fatal_injuries",
+            "dataType": "int64",
+            "sourceColumn": "fatal_injuries",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "serious_injuries",
+            "dataType": "int64",
+            "sourceColumn": "serious_injuries",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "minor_injuries",
+            "dataType": "int64",
+            "sourceColumn": "minor_injuries",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "uninjured",
+            "dataType": "int64",
+            "sourceColumn": "uninjured",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "injuries_not_reported",
+            "dataType": "int64",
+            "sourceColumn": "injuries_not_reported",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "aircraft_involved",
+            "dataType": "int64",
+            "sourceColumn": "aircraft_involved",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_fatal",
+            "dataType": "int64",
+            "sourceColumn": "is_fatal",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "highest_injury",
+            "dataType": "string",
+            "sourceColumn": "highest_injury",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "days_to_publication",
+            "dataType": "int64",
+            "sourceColumn": "days_to_publication",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactEvent",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let Source = fnLoadWarehouseTable(\"fact_event\") in Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "FactAircraft",
+        "columns": [
+          {
+            "name": "accident_number",
+            "dataType": "string",
+            "sourceColumn": "accident_number",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "event_key",
+            "dataType": "int64",
+            "sourceColumn": "event_key",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "date_key",
+            "dataType": "int64",
+            "sourceColumn": "date_key",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "aircraft_key",
+            "dataType": "int64",
+            "sourceColumn": "aircraft_key",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "context_key",
+            "dataType": "int64",
+            "sourceColumn": "context_key",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "aircraft_damage",
+            "dataType": "string",
+            "sourceColumn": "aircraft_damage",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "is_destroyed",
+            "dataType": "int64",
+            "sourceColumn": "is_destroyed",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "injury_severity_class",
+            "dataType": "string",
+            "sourceColumn": "injury_severity_class",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "registration",
+            "dataType": "string",
+            "sourceColumn": "registration",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "air_carrier",
+            "dataType": "string",
+            "sourceColumn": "air_carrier",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "FactAircraft",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let Source = fnLoadWarehouseTable(\"fact_aircraft\") in Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "DataQualityLog",
+        "columns": [
+          {
+            "name": "step",
+            "dataType": "string",
+            "sourceColumn": "step",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "column",
+            "dataType": "string",
+            "sourceColumn": "column",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "rows",
+            "dataType": "int64",
+            "sourceColumn": "rows",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "action",
+            "dataType": "string",
+            "sourceColumn": "action",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DataQualityLog",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = fnLoadWarehouseTable(\"data_quality_log\"),",
+                "    Typed  = Table.TransformColumnTypes(Source, {{\"rows\", Int64.Type}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "DataQualityChecks",
+        "columns": [
+          {
+            "name": "check_name",
+            "dataType": "string",
+            "sourceColumn": "check_name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "failing_rows",
+            "dataType": "int64",
+            "sourceColumn": "failing_rows",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "severity",
+            "dataType": "string",
+            "sourceColumn": "severity",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "DataQualityChecks",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = fnLoadWarehouseTable(\"data_quality_checks\"),",
+                "    Typed  = Table.TransformColumnTypes(Source, {{\"failing_rows\", Int64.Type}})",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Targets",
+        "columns": [
+          {
+            "name": "kpi",
+            "dataType": "string",
+            "sourceColumn": "kpi",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "target",
+            "dataType": "double",
+            "sourceColumn": "target",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "direction",
+            "dataType": "string",
+            "sourceColumn": "direction",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "note",
+            "dataType": "string",
+            "sourceColumn": "note",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Targets",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source   = Csv.Document(File.Contents(ProjectFolder & \"config\\targets.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    Typed    = Table.TransformColumnTypes(Promoted, {{\"target\", type number}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "SecurityUserCountry",
+        "columns": [
+          {
+            "name": "user_email",
+            "dataType": "string",
+            "sourceColumn": "user_email",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "country",
+            "dataType": "string",
+            "sourceColumn": "country",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "SecurityUserCountry",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source   = Csv.Document(File.Contents(ProjectFolder & \"config\\security_user_country.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true])",
+                "in",
+                "    Promoted"
+              ]
+            }
+          }
+        ],
+        "isHidden": true
+      },
+      {
+        "name": "Min Accidents",
+        "columns": [
+          {
+            "name": "Min Accidents",
+            "dataType": "int64",
+            "type": "calculatedTableColumn",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Value]",
+            "summarizeBy": "none",
+            "formatString": "0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Min Accidents",
+            "mode": "import",
+            "source": {
+              "type": "calculated",
+              "expression": "GENERATESERIES(10, 1000, 10)"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Min Accidents Value",
+            "expression": "SELECTEDVALUE('Min Accidents'[Min Accidents], 100)",
+            "formatString": "0"
+          }
+        ]
+      },
+      {
+        "name": "Top N",
+        "columns": [
+          {
+            "name": "Top N",
+            "dataType": "int64",
+            "type": "calculatedTableColumn",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Value]",
+            "summarizeBy": "none",
+            "formatString": "0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Top N",
+            "mode": "import",
+            "source": {
+              "type": "calculated",
+              "expression": "GENERATESERIES(5, 25, 1)"
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Top N Value",
+            "expression": "SELECTEDVALUE('Top N'[Top N], 10)",
+            "formatString": "0"
+          }
+        ]
+      },
+      {
+        "name": "_Measures",
+        "columns": [
+          {
+            "name": "Column",
+            "dataType": "string",
+            "isHidden": true,
+            "sourceColumn": "Column"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "_Measures",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [Column = text], {})",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Events",
+            "expression": [
+              "CALCULATE (",
+              "    COUNTROWS ( FactEvent ),",
+              "    CROSSFILTER ( FactAircraft[event_key], FactEvent[event_key], BOTH )",
+              ")"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "1 Counts"
+          },
+          {
+            "name": "Accidents",
+            "expression": "CALCULATE ( [Events], FactEvent[investigation_type] = \"Accident\" )",
+            "formatString": "#,0",
+            "displayFolder": "1 Counts"
+          },
+          {
+            "name": "Incidents",
+            "expression": "CALCULATE ( [Events], FactEvent[investigation_type] = \"Incident\" )",
+            "formatString": "#,0",
+            "displayFolder": "1 Counts"
+          },
+          {
+            "name": "Fatal Accidents",
+            "expression": "CALCULATE ( [Accidents], FactEvent[is_fatal] = 1 )",
+            "formatString": "#,0",
+            "displayFolder": "1 Counts"
+          },
+          {
+            "name": "Aircraft Involved",
+            "expression": "COUNTROWS ( FactAircraft )",
+            "formatString": "#,0",
+            "displayFolder": "1 Counts"
+          },
+          {
+            "name": "Multi-Aircraft Events",
+            "expression": "CALCULATE ( [Events], FactEvent[aircraft_involved] > 1 )",
+            "formatString": "#,0",
+            "displayFolder": "1 Counts"
+          },
+          {
+            "name": "Fatalities",
+            "expression": [
+              "CALCULATE (",
+              "    SUM ( FactEvent[fatal_injuries] ),",
+              "    CROSSFILTER ( FactAircraft[event_key], FactEvent[event_key], BOTH )",
+              ")"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "2 Injuries"
+          },
+          {
+            "name": "Serious Injuries",
+            "expression": [
+              "CALCULATE (",
+              "    SUM ( FactEvent[serious_injuries] ),",
+              "    CROSSFILTER ( FactAircraft[event_key], FactEvent[event_key], BOTH )",
+              ")"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "2 Injuries"
+          },
+          {
+            "name": "Minor Injuries",
+            "expression": [
+              "CALCULATE (",
+              "    SUM ( FactEvent[minor_injuries] ),",
+              "    CROSSFILTER ( FactAircraft[event_key], FactEvent[event_key], BOTH )",
+              ")"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "2 Injuries"
+          },
+          {
+            "name": "Fatalities per Fatal Accident",
+            "expression": "DIVIDE ( CALCULATE ( [Fatalities], FactEvent[investigation_type] = \"Accident\" ), [Fatal Accidents] )",
+            "formatString": "0.00",
+            "displayFolder": "2 Injuries"
+          },
+          {
+            "name": "Injury Data Not Reported %",
+            "expression": [
+              "DIVIDE (",
+              "    CALCULATE ( [Events], FactEvent[injuries_not_reported] = 1 ),",
+              "    [Events]",
+              ")"
+            ],
+            "formatString": "0.0%",
+            "displayFolder": "2 Injuries"
+          },
+          {
+            "name": "Fatalities (naive, double-counted)",
+            "expression": [
+              "// TEACHING MEASURE: what you get if you sum injuries on the aircraft grain. Compare with [Fatalities]",
+              "// on the Data Quality page to show why the two-fact design is needed.",
+              "SUMX ( FactAircraft, RELATED ( FactEvent[fatal_injuries] ) )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "2 Injuries"
+          },
+          {
+            "name": "Fatal Accident Rate %",
+            "expression": "DIVIDE ( [Fatal Accidents], [Accidents] )",
+            "formatString": "0.0%",
+            "displayFolder": "3 Severity rates"
+          },
+          {
+            "name": "Aircraft Destroyed %",
+            "expression": "DIVIDE ( SUM ( FactAircraft[is_destroyed] ), [Aircraft Involved] )",
+            "formatString": "0.0%",
+            "displayFolder": "3 Severity rates"
+          },
+          {
+            "name": "Relative Fatal Risk",
+            "expression": [
+              "// Fatal-accident rate of the current slice ÷ rate of everything selected on the page.",
+              "// 2.0 = twice as likely to be fatal as the average accident in view. Works on ANY dimension.",
+              "DIVIDE (",
+              "    [Fatal Accident Rate %],",
+              "    CALCULATE ( [Fatal Accident Rate %], ALLSELECTED ( DimFlightContext ), ALLSELECTED ( DimAircraft ), ALLSELECTED ( DimLocation ) )",
+              ")"
+            ],
+            "formatString": "0.00\"×\"",
+            "displayFolder": "3 Severity rates"
+          },
+          {
+            "name": "Relative Fatal Risk Colour",
+            "expression": [
+              "VAR r = [Relative Fatal Risk]",
+              "RETURN SWITCH ( TRUE (), ISBLANK ( r ), \"#9C9C9C\", r >= 1.5, \"#DC3C3D\", r >= 1.0, \"#F18A59\", \"#257DE0\" )"
+            ],
+            "displayFolder": "3 Severity rates"
+          },
+          {
+            "name": "Target – Fatal Accident Rate",
+            "expression": "LOOKUPVALUE ( Targets[target], Targets[kpi], \"Fatal Accident Rate %\" )",
+            "formatString": "0.0%",
+            "displayFolder": "4 Targets (data-driven)"
+          },
+          {
+            "name": "Target – Aircraft Destroyed",
+            "expression": "LOOKUPVALUE ( Targets[target], Targets[kpi], \"Destroyed Aircraft %\" )",
+            "formatString": "0.0%",
+            "displayFolder": "4 Targets (data-driven)"
+          },
+          {
+            "name": "Fatal Rate vs Target (pp)",
+            "expression": "( [Fatal Accident Rate %] - [Target – Fatal Accident Rate] ) * 100",
+            "formatString": "+0.0;-0.0;0.0",
+            "displayFolder": "4 Targets (data-driven)"
+          },
+          {
+            "name": "Fatal Rate Status",
+            "expression": [
+              "VAR gap = [Fatal Rate vs Target (pp)]",
+              "RETURN IF ( ISBLANK ( gap ), BLANK (), IF ( gap <= 0, \"▼ within target\", \"▲ above target\" ) )"
+            ],
+            "displayFolder": "4 Targets (data-driven)"
+          },
+          {
+            "name": "Latest Data Year",
+            "expression": [
+              "// Derived from the data (not today's date): year of the most recent event in the whole model",
+              "INT ( CALCULATE ( MAX ( FactEvent[date_key] ), REMOVEFILTERS () ) / 10000 )"
+            ],
+            "formatString": "0",
+            "displayFolder": "5 Time intelligence"
+          },
+          {
+            "name": "Accidents PY",
+            "expression": "CALCULATE ( [Accidents], SAMEPERIODLASTYEAR ( DimDate[date] ) )",
+            "formatString": "#,0",
+            "displayFolder": "5 Time intelligence"
+          },
+          {
+            "name": "Accidents YoY %",
+            "expression": "DIVIDE ( [Accidents] - [Accidents PY], [Accidents PY] )",
+            "formatString": "+0.0%;-0.0%;0.0%",
+            "displayFolder": "5 Time intelligence"
+          },
+          {
+            "name": "Accidents 5Y Rolling Avg",
+            "expression": [
+              "// Average yearly accidents over the 5 years ending at the last date in context",
+              "VAR LastDate = MAX ( DimDate[date] )",
+              "RETURN",
+              "    DIVIDE (",
+              "        CALCULATE ( [Accidents], DATESINPERIOD ( DimDate[date], LastDate, -5, YEAR ) ),",
+              "        5",
+              "    )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "5 Time intelligence"
+          },
+          {
+            "name": "Fatal Accident Rate % 5Y Rolling",
+            "expression": "CALCULATE ( [Fatal Accident Rate %], DATESINPERIOD ( DimDate[date], MAX ( DimDate[date] ), -5, YEAR ) )",
+            "formatString": "0.0%",
+            "displayFolder": "5 Time intelligence"
+          },
+          {
+            "name": "Accidents – First Decade in View",
+            "expression": [
+              "// Compares the earliest and latest decade currently selected — no years typed in",
+              "VAR FirstDecade = CALCULATE ( MIN ( DimDate[decade] ), FILTER ( VALUES ( DimDate[decade] ), [Accidents] > 0 ) )",
+              "RETURN CALCULATE ( [Accidents], DimDate[decade] = FirstDecade )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "5 Time intelligence"
+          },
+          {
+            "name": "Accidents – Last Decade in View",
+            "expression": [
+              "VAR LastDecade = CALCULATE ( MAX ( DimDate[decade] ), FILTER ( VALUES ( DimDate[decade] ), [Accidents] > 0 ) )",
+              "RETURN CALCULATE ( [Accidents], DimDate[decade] = LastDecade )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "5 Time intelligence"
+          },
+          {
+            "name": "Worst Year (Fatalities)",
+            "expression": [
+              "VAR t = ADDCOLUMNS ( VALUES ( DimDate[year] ), \"@f\", [Fatalities] )",
+              "RETURN MAXX ( TOPN ( 1, t, [@f], DESC ), DimDate[year] )"
+            ],
+            "formatString": "0",
+            "displayFolder": "5 Time intelligence"
+          },
+          {
+            "name": "Median Days to Report Publication",
+            "expression": [
+              "CALCULATE (",
+              "    MEDIAN ( FactEvent[days_to_publication] ),",
+              "    CROSSFILTER ( FactAircraft[event_key], FactEvent[event_key], BOTH )",
+              ")"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "5 Time intelligence"
+          },
+          {
+            "name": "Make Rank (Accidents)",
+            "expression": [
+              "// Only ranks manufacturers above the 'Min Accidents' What-If threshold (default 100) so tiny samples",
+              "// don't top the chart; threshold is a report parameter, not a constant.",
+              "VAR MinN = SELECTEDVALUE ( 'Min Accidents'[Min Accidents], 100 )",
+              "RETURN",
+              "    IF (",
+              "        HASONEVALUE ( DimAircraft[make] ) && [Accidents] >= MinN,",
+              "        RANKX ( FILTER ( ALLSELECTED ( DimAircraft[make] ), [Accidents] >= MinN ), [Accidents], , DESC, DENSE )",
+              "    )"
+            ],
+            "formatString": "0",
+            "displayFolder": "6 Ranking"
+          },
+          {
+            "name": "Make Rank (Fatal Rate)",
+            "expression": [
+              "VAR MinN = SELECTEDVALUE ( 'Min Accidents'[Min Accidents], 100 )",
+              "RETURN",
+              "    IF (",
+              "        HASONEVALUE ( DimAircraft[make] ) && [Accidents] >= MinN,",
+              "        RANKX ( FILTER ( ALLSELECTED ( DimAircraft[make] ), [Accidents] >= MinN ), [Fatal Accident Rate %], , DESC, DENSE )",
+              "    )"
+            ],
+            "formatString": "0",
+            "displayFolder": "6 Ranking"
+          },
+          {
+            "name": "Top N Filter (Accidents)",
+            "expression": [
+              "VAR N = SELECTEDVALUE ( 'Top N'[Top N], 10 )",
+              "RETURN IF ( [Make Rank (Accidents)] <= N, 1, 0 )"
+            ],
+            "displayFolder": "6 Ranking"
+          },
+          {
+            "name": "Phase Share of Fatal Accidents %",
+            "expression": "DIVIDE ( [Fatal Accidents], CALCULATE ( [Fatal Accidents], ALLSELECTED ( DimFlightContext[phase_of_flight] ) ) )",
+            "formatString": "0.0%",
+            "displayFolder": "6 Ranking"
+          },
+          {
+            "name": "Accidents (Top N makes)",
+            "expression": [
+              "// Bar-chart helper: returns accidents only for manufacturers inside the Top N (blank rows drop out of the visual)",
+              "IF ( [Top N Filter (Accidents)] = 1, [Accidents] )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "6 Ranking"
+          },
+          {
+            "name": "Fatal Accident Rate % (min sample)",
+            "expression": [
+              "// Rate shown only for groups with at least 'Min Accidents' accidents, so tiny samples don't top the ranking",
+              "IF ( [Accidents] >= SELECTEDVALUE ( 'Min Accidents'[Min Accidents], 100 ), [Fatal Accident Rate %] )"
+            ],
+            "formatString": "0.0%",
+            "displayFolder": "6 Ranking"
+          },
+          {
+            "name": "Avg Latitude",
+            "expression": [
+              "CALCULATE (",
+              "    AVERAGE ( FactEvent[latitude] ),",
+              "    CROSSFILTER ( FactAircraft[event_key], FactEvent[event_key], BOTH )",
+              ")"
+            ],
+            "formatString": "0.00",
+            "displayFolder": "8 Geography"
+          },
+          {
+            "name": "Avg Longitude",
+            "expression": [
+              "CALCULATE (",
+              "    AVERAGE ( FactEvent[longitude] ),",
+              "    CROSSFILTER ( FactAircraft[event_key], FactEvent[event_key], BOTH )",
+              ")"
+            ],
+            "formatString": "0.00",
+            "displayFolder": "8 Geography"
+          },
+          {
+            "name": "Coordinates Coverage %",
+            "expression": [
+              "// Share of events in view that carry latitude/longitude (shown in the Geography subtitle)",
+              "DIVIDE (",
+              "    CALCULATE ( [Events], NOT ISBLANK ( FactEvent[latitude] ) ),",
+              "    [Events]",
+              ")"
+            ],
+            "formatString": "0.0%",
+            "displayFolder": "8 Geography"
+          },
+          {
+            "name": "Title – Window",
+            "expression": [
+              "VAR y0 = CALCULATE ( MIN ( DimDate[year] ), FILTER ( VALUES ( DimDate[year] ), [Events] > 0 ) )",
+              "VAR y1 = CALCULATE ( MAX ( DimDate[year] ), FILTER ( VALUES ( DimDate[year] ), [Events] > 0 ) )",
+              "RETURN \"NTSB occurrences \" & y0 & \"–\" & y1"
+            ],
+            "displayFolder": "7 Labels"
+          },
+          {
+            "name": "Title – Selection",
+            "expression": [
+              "VAR Cat  = IF ( ISFILTERED ( DimAircraft[aircraft_category] ), CONCATENATEX ( VALUES ( DimAircraft[aircraft_category] ), DimAircraft[aircraft_category], \", \" ), \"All aircraft categories\" )",
+              "VAR Ctry = IF ( ISFILTERED ( DimLocation[country] ), CONCATENATEX ( VALUES ( DimLocation[country] ), DimLocation[country], \", \" ), \"All countries\" )",
+              "RETURN Cat & \"  ·  \" & Ctry"
+            ],
+            "displayFolder": "7 Labels"
+          },
+          {
+            "name": "Headline – Weather",
+            "expression": [
+              "// Narrative sentence computed from the data (used in a card): which weather condition is deadliest",
+              "VAR t = FILTER ( ADDCOLUMNS ( VALUES ( DimFlightContext[weather_condition] ), \"@r\", [Fatal Accident Rate %], \"@n\", [Accidents] ),",
+              "                 [@n] >= SELECTEDVALUE ( 'Min Accidents'[Min Accidents], 100 ) )",
+              "VAR worst = TOPN ( 1, t, [@r], DESC )",
+              "RETURN",
+              "    \"Accidents in \" & MAXX ( worst, DimFlightContext[weather_condition] ) & \" are fatal \"",
+              "        & FORMAT ( MAXX ( worst, [@r] ), \"0%\" ) & \" of the time vs \" & FORMAT ( [Fatal Accident Rate %], \"0%\" ) & \" overall.\""
+            ],
+            "displayFolder": "7 Labels"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "865fed2d-3856-7f85-35a7-fcaa62367b4e",
+        "fromTable": "FactEvent",
+        "fromColumn": "date_key",
+        "toTable": "DimDate",
+        "toColumn": "date_key"
+      },
+      {
+        "name": "247f5557-bda9-904c-20d0-a3f47c0f8baa",
+        "fromTable": "FactEvent",
+        "fromColumn": "location_key",
+        "toTable": "DimLocation",
+        "toColumn": "location_key"
+      },
+      {
+        "name": "bcd7c7ae-1d8f-6799-dd50-9bb869834f30",
+        "fromTable": "FactAircraft",
+        "fromColumn": "event_key",
+        "toTable": "FactEvent",
+        "toColumn": "event_key"
+      },
+      {
+        "name": "e9f02f8f-f26c-05be-5c42-5961c6627843",
+        "fromTable": "FactAircraft",
+        "fromColumn": "aircraft_key",
+        "toTable": "DimAircraft",
+        "toColumn": "aircraft_key"
+      },
+      {
+        "name": "caed328e-e3d9-ffb2-c129-ed13e0552da2",
+        "fromTable": "FactAircraft",
+        "fromColumn": "context_key",
+        "toTable": "DimFlightContext",
+        "toColumn": "context_key"
+      }
+    ],
+    "expressions": [
+      {
+        "name": "ProjectFolder",
+        "kind": "m",
+        "expression": [
+          "// Root folder of the cloned repository, ending with a backslash. The ONLY value to change per machine.",
+          "\"C:\\Projects\\aviation-safety-powerbi\\\" meta [IsParameterQuery = true, Type = \"Text\", IsParameterQueryRequired = true]"
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          }
+        ]
+      },
+      {
+        "name": "Settings",
+        "kind": "m",
+        "expression": [
+          "// Settings: the same settings.json the Python ETL reads — single source of truth for paths & rules.",
+          "let",
+          "    Source = Json.Document(File.Contents(ProjectFolder & \"config\\settings.json\"))",
+          "in",
+          "    Source"
+        ]
+      },
+      {
+        "name": "ColumnMap",
+        "kind": "m",
+        "expression": [
+          "let",
+          "    Source   = Csv.Document(File.Contents(ProjectFolder & \"config\\column_map.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+          "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true])",
+          "in",
+          "    Promoted"
+        ]
+      },
+      {
+        "name": "ValueMaps",
+        "kind": "m",
+        "expression": [
+          "let",
+          "    Source   = Csv.Document(File.Contents(ProjectFolder & \"config\\value_maps.csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+          "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true])",
+          "in",
+          "    Promoted"
+        ]
+      },
+      {
+        "name": "fnTypeByConvention",
+        "kind": "m",
+        "expression": [
+          "// Assigns column types from naming conventions (see 00_README.md) — no per-table column lists.",
+          "(t as table) as table =>",
+          "let",
+          "    Names = Table.ColumnNames(t),",
+          "    IsInt = (n as text) as logical =>",
+          "        Text.EndsWith(n, \"_key\") or Text.EndsWith(n, \"_no\") or Text.StartsWith(n, \"is_\")",
+          "        or List.Contains({\"year\", \"decade\", \"uninjured\", \"aircraft_involved\", \"injuries_not_reported\"}, n)",
+          "        or Text.EndsWith(n, \"_injuries\") or Text.StartsWith(n, \"number_of_\") or Text.StartsWith(n, \"days_\"),",
+          "    IsDec  = (n as text) as logical => List.Contains({\"latitude\", \"longitude\"}, n) or Text.EndsWith(n, \"_rate\") or Text.EndsWith(n, \"_pct\"),",
+          "    IsDate = (n as text) as logical => n = \"date\" or Text.EndsWith(n, \"_date\"),",
+          "    Pairs  = List.Transform(Names, (n) =>",
+          "                {n, if IsInt(n) then Int64.Type else if IsDec(n) then type number else if IsDate(n) then type date else type text}),",
+          "    Typed  = Table.TransformColumnTypes(t, Pairs, \"en-US\")",
+          "in",
+          "    Typed"
+        ]
+      },
+      {
+        "name": "fnLoadWarehouseTable",
+        "kind": "m",
+        "expression": [
+          "(name as text) as table =>",
+          "let",
+          "    Folder   = ProjectFolder & Text.Replace(Settings[warehouse][export_dir], \"/\", \"\\\") & \"\\\",",
+          "    Source   = Csv.Document(File.Contents(Folder & name & \".csv\"), [Delimiter = \",\", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+          "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+          "    Blanks   = Table.ReplaceValue(Promoted, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Promoted)),",
+          "    Typed    = fnTypeByConvention(Blanks)",
+          "in",
+          "    Typed"
+        ]
+      },
+      {
+        "name": "fnPyToNetDateFormat",
+        "kind": "m",
+        "expression": [
+          "// settings.json stores Python strftime formats (shared with the ETL); convert to .NET format strings.",
+          "(fmt as text) as text =>",
+          "    List.Accumulate({{\"%Y\", \"yyyy\"}, {\"%m\", \"MM\"}, {\"%d\", \"dd\"}, {\"%H\", \"HH\"}, {\"%M\", \"mm\"}, {\"%S\", \"ss\"}}, fmt,",
+          "        (s, p) => Text.Replace(s, p{0}, p{1}))"
+        ]
+      },
+      {
+        "name": "fnParseDate",
+        "kind": "m",
+        "expression": [
+          "// Tries each configured format in order; returns null for blanks and for values no format matches.",
+          "(value as nullable text, formats as list) as nullable date =>",
+          "let",
+          "    v = if value = null then null else Text.Trim(value),",
+          "    Attempts = List.Transform(formats, (f) => try Date.FromText(v, [Format = fnPyToNetDateFormat(f), Culture = \"en-US\"]) otherwise null),",
+          "    Result = if v = null or v = \"\" then null else List.First(List.RemoveNulls(Attempts), null)",
+          "in",
+          "    Result"
+        ]
+      },
+      {
+        "name": "RawStaging",
+        "kind": "m",
+        "expression": [
+          "// RawStaging — the Python conform step re-implemented in M, driven entirely by the config tables.",
+          "// Use it to show Power Query skills or to run the model without Python (then build facts from it).",
+          "let",
+          "    Src       = Settings[source],",
+          "    RawPath   = ProjectFolder & Text.Replace(Src[raw_dir], \"/\", \"\\\") & \"\\\" & Src[raw_file],",
+          "    Encoding  = if Text.Lower(Src[encoding]) = \"latin-1\" then 1252 else 65001,",
+          "    Source    = Csv.Document(File.Contents(RawPath), [Delimiter = Src[delimiter], Encoding = Encoding, QuoteStyle = QuoteStyle.Csv]),",
+          "    Promoted  = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+          "",
+          "    // 1. rename source -> logical columns using ColumnMap (fails loudly if a required column is missing)",
+          "    Present   = Table.SelectRows(ColumnMap, each List.Contains(Table.ColumnNames(Promoted), [source_column])),",
+          "    MissingRequired = Table.SelectRows(ColumnMap, each [required] = \"true\" and not List.Contains(Table.ColumnNames(Promoted), [source_column])),",
+          "    Guard     = if Table.RowCount(MissingRequired) > 0",
+          "                then error Error.Record(\"Schema\", \"Required columns missing\", Text.Combine(MissingRequired[source_column], \", \"))",
+          "                else Promoted,",
+          "    Selected  = Table.SelectColumns(Guard, Present[source_column]),",
+          "    Renamed   = Table.RenameColumns(Selected, List.Zip({Present[source_column], Present[logical_name]})),",
+          "",
+          "    // 2. trim + strip control characters on text columns",
+          "    TextCols  = List.Intersect({Table.SelectRows(Present, each [dtype] = \"text\")[logical_name], Table.ColumnNames(Renamed)}),",
+          "    Cleaned   = Table.TransformColumns(Renamed, List.Transform(TextCols, (c) => {c, each if _ = null then null else Text.Trim(Text.Clean(_)), type nullable text})),",
+          "",
+          "    // 3. casing rules from settings.json (title / upper / lower)",
+          "    CaseRules = Record.ToTable(Settings[text_case]),",
+          "    Cased     = List.Accumulate(Table.ToRecords(CaseRules), Cleaned, (t, r) =>",
+          "                    if List.Contains(Table.ColumnNames(t), r[Name]) then",
+          "                        Table.TransformColumns(t, {{r[Name], (v) => if v = null then null",
+          "                            else if r[Value] = \"title\" then Text.Proper(v) else if r[Value] = \"upper\" then Text.Upper(v) else Text.Lower(v), type nullable text}})",
+          "                    else t),",
+          "",
+          "    // 4. code/synonym -> standard label (whole-cell match), one pass per mapping row",
+          "    Mapped    = List.Accumulate(Table.ToRecords(ValueMaps), Cased, (t, r) =>",
+          "                    if List.Contains(Table.ColumnNames(t), r[logical_name])",
+          "                    then Table.ReplaceValue(t, r[source_value], r[standard_value], Replacer.ReplaceValue, {r[logical_name]})",
+          "                    else t),",
+          "",
+          "    // 5. blanks -> null, numbers typed",
+          "    Blanks    = Table.ReplaceValue(Mapped, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Mapped)),",
+          "    NumCols   = List.Intersect({Table.SelectRows(Present, each [dtype] = \"number\")[logical_name], Table.ColumnNames(Blanks)}),",
+          "    Numbers   = Table.TransformColumnTypes(Blanks, List.Transform(NumCols, each {_, type number}), \"en-US\"),",
+          "",
+          "    // 6. dates with the configured format list per column",
+          "    DateCols  = List.Intersect({Table.SelectRows(Present, each [dtype] = \"date\")[logical_name], Table.ColumnNames(Numbers)}),",
+          "    Dates     = List.Accumulate(DateCols, Numbers, (t, c) =>",
+          "                    Table.TransformColumns(t, {{c, (v) => fnParseDate(v, Record.FieldOrDefault(Settings[date_formats], c, {\"%Y-%m-%d\"})), type nullable date}})),",
+          "",
+          "    // 7. optional analysis window from settings",
+          "    StartYear = Settings[analysis_start_year],",
+          "    Windowed  = if StartYear = null then Dates else Table.SelectRows(Dates, each [event_date] <> null and Date.Year([event_date]) >= StartYear)",
+          "in",
+          "    Windowed"
+        ]
+      }
+    ],
+    "roles": [
+      {
+        "name": "Country Scoped",
+        "modelPermission": "read",
+        "tablePermissions": [
+          {
+            "name": "DimLocation",
+            "filterExpression": "[country] IN CALCULATETABLE ( VALUES ( SecurityUserCountry[country] ), SecurityUserCountry[user_email] = LOWER ( USERPRINCIPALNAME () ) )"
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"ProjectFolder\", \"Settings\", \"ColumnMap\", \"ValueMaps\", \"fnTypeByConvention\", \"fnLoadWarehouseTable\", \"fnPyToNetDateFormat\", \"fnParseDate\", \"RawStaging\", \"DimDate\", \"DimLocation\", \"DimAircraft\", \"DimFlightContext\", \"FactEvent\", \"FactAircraft\", \"DataQualityLog\", \"DataQualityChecks\", \"Targets\", \"SecurityUserCountry\", \"_Measures\"]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "name": "adeb24964b65b8fbdcc9",
+  "position": {
+    "x": 784,
+    "y": 116,
+    "z": 6000,
+    "width": 480,
+    "height": 588,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DataQualityChecks"
+                    }
+                  },
+                  "Property": "check_name"
+                }
+              },
+              "queryRef": "DataQualityChecks.check_name",
+              "nativeQueryRef": "check_name"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DataQualityChecks"
+                    }
+                  },
+                  "Property": "failing_rows"
+                }
+              },
+              "queryRef": "DataQualityChecks.failing_rows",
+              "nativeQueryRef": "failing_rows"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DataQualityChecks"
+                    }
+                  },
+                  "Property": "severity"
+                }
+              },
+              "queryRef": "DataQualityChecks.severity",
+              "nativeQueryRef": "severity"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Data-quality checks'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Table of data-quality checks with failing rows and severity'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

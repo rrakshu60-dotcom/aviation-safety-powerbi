@@ -19,3 +19,10 @@ let
     Typed    = Table.TransformColumnTypes(Promoted, {{"target", type number}}, "en-US")
 in
     Typed
+
+// ---------- SecurityUserCountry ----------  (optional row-level security demo: role "Country Scoped")
+let
+    Source   = Csv.Document(File.Contents(ProjectFolder & "config\security_user_country.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true])
+in
+    Promoted

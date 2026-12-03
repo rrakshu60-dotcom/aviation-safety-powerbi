@@ -1,0 +1,114 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.3.0/schema.json",
+  "name": "1f0f7db607e9141e7765",
+  "position": {
+    "x": 16,
+    "y": 116,
+    "z": 5000,
+    "width": 760,
+    "height": 588,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DataQualityLog"
+                    }
+                  },
+                  "Property": "step"
+                }
+              },
+              "queryRef": "DataQualityLog.step",
+              "nativeQueryRef": "step"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DataQualityLog"
+                    }
+                  },
+                  "Property": "column"
+                }
+              },
+              "queryRef": "DataQualityLog.column",
+              "nativeQueryRef": "column"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DataQualityLog"
+                    }
+                  },
+                  "Property": "rows"
+                }
+              },
+              "queryRef": "DataQualityLog.rows",
+              "nativeQueryRef": "rows"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "DataQualityLog"
+                    }
+                  },
+                  "Property": "action"
+                }
+              },
+              "queryRef": "DataQualityLog.action",
+              "nativeQueryRef": "action"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cleaning log'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Table of every cleaning rule applied by the ETL'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

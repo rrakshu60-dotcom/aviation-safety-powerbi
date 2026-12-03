@@ -22,3 +22,10 @@ let
     Typed  = Table.TransformColumnTypes(Source, {{"rows", Int64.Type}})
 in
     Typed
+
+// ---------- DataQualityChecks ----------  (shown on the "Data quality" report page)
+let
+    Source = fnLoadWarehouseTable("data_quality_checks"),
+    Typed  = Table.TransformColumnTypes(Source, {{"failing_rows", Int64.Type}})
+in
+    Typed
