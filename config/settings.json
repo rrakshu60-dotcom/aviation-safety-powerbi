@@ -1,0 +1,52 @@
+{
+  "source": {
+    "kaggle_dataset": "yassereleraky/aviation-accident-ntsb",
+    "kaggle_files": [
+      "AviationData.csv"
+    ],
+    "raw_dir": "data/raw",
+    "raw_file": "AviationData.csv",
+    "encoding": "latin-1",
+    "delimiter": ","
+  },
+  "date_formats": {
+    "event_date": [
+      "%Y-%m-%d",
+      "%m/%d/%Y",
+      "%d-%m-%Y"
+    ],
+    "publication_date": [
+      "%d-%m-%Y",
+      "%Y-%m-%d",
+      "%m/%d/%Y"
+    ]
+  },
+  "text_case": {
+    "make": "title",
+    "model": "upper",
+    "location": "title",
+    "airport_code": "upper",
+    "registration": "upper"
+  },
+  "domains": {
+    "report_status": {
+      "allowed": [
+        "Probable Cause",
+        "Factual",
+        "Foreign",
+        "Preliminary"
+      ],
+      "other_label": "Narrative text in status field"
+    }
+  },
+  "home_country": "United States",
+  "analysis_start_year": 1982,
+  "data_quality": {
+    "min_date_parse_rate": 0.99,
+    "max_null_rate_required": 0.0
+  },
+  "warehouse": {
+    "db_file": "data/warehouse/aviation_safety.db",
+    "export_dir": "data/warehouse"
+  }
+}

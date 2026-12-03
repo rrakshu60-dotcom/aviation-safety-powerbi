@@ -1,0 +1,32 @@
+logical_name,source_column,required,dtype,description
+event_id,Event.Id,true,text,Unique id of the occurrence (one event can involve several aircraft)
+investigation_type,Investigation.Type,true,text,Accident or Incident
+accident_number,Accident.Number,true,text,NTSB case number (one per aircraft)
+event_date,Event.Date,true,date,Date of the occurrence
+location,Location,false,text,"City, State"
+country,Country,false,text,Country of occurrence
+latitude,Latitude,false,coordinate,Latitude (decimal or DDMMSS[N/S])
+longitude,Longitude,false,coordinate,Longitude (decimal or DDDMMSS[E/W])
+airport_code,Airport.Code,false,text,Airport identifier
+airport_name,Airport.Name,false,text,Airport name
+injury_severity,Injury.Severity,false,text,"Severity text, e.g. Fatal(2), Non-Fatal"
+aircraft_damage,Aircraft.damage,false,text,Destroyed / Substantial / Minor
+aircraft_category,Aircraft.Category,false,text,"Airplane, Helicopter, ..."
+registration,Registration.Number,false,text,Aircraft registration
+make,Make,false,text,Manufacturer
+model,Model,false,text,Model
+amateur_built,Amateur.Built,false,text,Yes/No
+number_of_engines,Number.of.Engines,false,number,Engine count
+engine_type,Engine.Type,false,text,"Reciprocating, Turbo Fan, ..."
+far_description,FAR.Description,false,text,Regulation the flight operated under
+schedule,Schedule,false,text,Scheduled / non-scheduled
+purpose_of_flight,Purpose.of.flight,false,text,"Personal, Instructional, ..."
+air_carrier,Air.carrier,false,text,Operator name
+fatal_injuries,Total.Fatal.Injuries,false,number,Event-level fatal injuries
+serious_injuries,Total.Serious.Injuries,false,number,Event-level serious injuries
+minor_injuries,Total.Minor.Injuries,false,number,Event-level minor injuries
+uninjured,Total.Uninjured,false,number,Event-level uninjured
+weather_condition,Weather.Condition,false,text,VMC / IMC
+phase_of_flight,Broad.phase.of.flight,false,text,"Takeoff, Landing, ..."
+report_status,Report.Status,false,text,Status of the investigation report
+publication_date,Publication.Date,false,date,Report publication date

@@ -1,0 +1,9 @@
+check_name,failing_rows,severity
+event_id unique in fact_event,0,error
+aircraft rows conserved (staging = fact_aircraft),0,error
+every event has a date in dim_date,0,error
+no negative injury counts,0,error
+event-level injuries consistent across aircraft rows,0,warn
+event date not in the future,0,warn
+severity text says Fatal but fatal count is 0,31,warn
+accident_number unique,26,warn

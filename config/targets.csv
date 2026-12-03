@@ -1,0 +1,4 @@
+kpi,target,direction,note
+Fatal Accident Rate %,0.15,lower,Share of accidents with at least one fatality
+Destroyed Aircraft %,0.15,lower,Share of aircraft destroyed
+IMC Fatal Rate %,0.45,lower,Fatal accident rate in instrument conditions

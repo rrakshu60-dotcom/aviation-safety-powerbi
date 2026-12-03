@@ -1,0 +1,263 @@
+// =============================================================================
+//  Aviation Safety — DAX measure library  (home table: _Measures)
+//
+//  Model recap (see docs/02_data_model.md)
+//    DimDate ─┐                        ┌─ DimAircraft
+//    DimLocation ─► FactEvent ─(1:*)─► FactAircraft ◄─ DimFlightContext
+//    FactEvent  = one row per occurrence  (injury totals live here — counted ONCE per event)
+//    FactAircraft = one row per aircraft involved (damage, make/model, phase, weather, purpose)
+//
+//  KEY PATTERN: event-level measures use CROSSFILTER(..., BOTH) *inside the measure* so that
+//  slicing by an aircraft attribute (e.g. Make = Cessna, Phase = Landing) filters the events,
+//  while a mid-air collision between two aircraft is still counted as one event and its
+//  fatalities are not double-counted. The relationship itself stays single-direction
+//  (no ambiguous paths, predictable RLS, better performance).
+//
+//  Nothing dataset-specific is hard-coded: targets come from the Targets table (config/targets.csv),
+//  the reporting window is derived from the data, and threshold inputs are What-If parameters.
+// =============================================================================
+
+
+// -- Folder: 1 Counts ----------------------------------------------------------
+
+Events =
+CALCULATE (
+    COUNTROWS ( FactEvent ),
+    CROSSFILTER ( FactAircraft[event_key], FactEvent[event_key], BOTH )
+)
+// Format: #,0
+
+Accidents =
+CALCULATE ( [Events], FactEvent[investigation_type] = "Accident" )
+// Format: #,0     ("Accident"/"Incident" is the NTSB classification itself, not a tunable value)
+
+Incidents =
+CALCULATE ( [Events], FactEvent[investigation_type] = "Incident" )
+// Format: #,0
+
+Fatal Accidents =
+CALCULATE ( [Accidents], FactEvent[is_fatal] = 1 )
+// Format: #,0
+
+Aircraft Involved =
+COUNTROWS ( FactAircraft )
+// Format: #,0
+
+Multi-Aircraft Events =
+CALCULATE ( [Events], FactEvent[aircraft_involved] > 1 )
+// Format: #,0
+
+
+// -- Folder: 2 Injuries --------------------------------------------------------
+
+Fatalities =
+CALCULATE (
+    SUM ( FactEvent[fatal_injuries] ),
+    CROSSFILTER ( FactAircraft[event_key], FactEvent[event_key], BOTH )
+)
+// Format: #,0
+
+Serious Injuries =
+CALCULATE (
+    SUM ( FactEvent[serious_injuries] ),
+    CROSSFILTER ( FactAircraft[event_key], FactEvent[event_key], BOTH )
+)
+// Format: #,0
+
+Minor Injuries =
+CALCULATE (
+    SUM ( FactEvent[minor_injuries] ),
+    CROSSFILTER ( FactAircraft[event_key], FactEvent[event_key], BOTH )
+)
+// Format: #,0
+
+Fatalities per Fatal Accident =
+DIVIDE ( CALCULATE ( [Fatalities], FactEvent[investigation_type] = "Accident" ), [Fatal Accidents] )
+// Format: 0.00
+
+Injury Data Not Reported % =
+DIVIDE (
+    CALCULATE ( [Events], FactEvent[injuries_not_reported] = 1 ),
+    [Events]
+)
+// Format: 0.0%   (shown on the Data Quality page — readers should know the coverage)
+
+Fatalities (naive, double-counted) =
+// TEACHING MEASURE: what you get if you sum injuries on the aircraft grain. Compare with [Fatalities]
+// on the Data Quality page to show why the two-fact design is needed.
+SUMX ( FactAircraft, RELATED ( FactEvent[fatal_injuries] ) )
+// Format: #,0
+
+
+// -- Folder: 3 Severity rates --------------------------------------------------
+
+Fatal Accident Rate % =
+DIVIDE ( [Fatal Accidents], [Accidents] )
+// Format: 0.0%
+
+Aircraft Destroyed % =
+DIVIDE ( SUM ( FactAircraft[is_destroyed] ), [Aircraft Involved] )
+// Format: 0.0%
+
+Relative Fatal Risk =
+// Fatal-accident rate of the current slice ÷ rate of everything selected on the page.
+// 2.0 = twice as likely to be fatal as the average accident in view. Works on ANY dimension.
+DIVIDE (
+    [Fatal Accident Rate %],
+    CALCULATE ( [Fatal Accident Rate %], ALLSELECTED ( DimFlightContext ), ALLSELECTED ( DimAircraft ), ALLSELECTED ( DimLocation ) )
+)
+// Format: 0.00"×"
+
+Relative Fatal Risk Colour =
+VAR r = [Relative Fatal Risk]
+RETURN SWITCH ( TRUE (), ISBLANK ( r ), "#9C9C9C", r >= 1.5, "#DC3C3D", r >= 1.0, "#F18A59", "#257DE0" )
+
+
+// -- Folder: 4 Targets (data-driven) -------------------------------------------
+
+Target – Fatal Accident Rate =
+LOOKUPVALUE ( Targets[target], Targets[kpi], "Fatal Accident Rate %" )
+// Format: 0.0%
+
+Target – Aircraft Destroyed =
+LOOKUPVALUE ( Targets[target], Targets[kpi], "Destroyed Aircraft %" )
+// Format: 0.0%
+
+Fatal Rate vs Target (pp) =
+( [Fatal Accident Rate %] - [Target – Fatal Accident Rate] ) * 100
+// Format: +0.0;-0.0;0.0
+
+Fatal Rate Status =
+VAR gap = [Fatal Rate vs Target (pp)]
+RETURN IF ( ISBLANK ( gap ), BLANK (), IF ( gap <= 0, "▼ within target", "▲ above target" ) )
+
+
+// -- Folder: 5 Time intelligence -----------------------------------------------
+
+Latest Data Year =
+// Derived from the data (not today's date): year of the most recent event in the whole model
+INT ( CALCULATE ( MAX ( FactEvent[date_key] ), REMOVEFILTERS () ) / 10000 )
+// Format: 0
+
+Accidents PY =
+CALCULATE ( [Accidents], SAMEPERIODLASTYEAR ( DimDate[date] ) )
+// Format: #,0
+
+Accidents YoY % =
+DIVIDE ( [Accidents] - [Accidents PY], [Accidents PY] )
+// Format: +0.0%;-0.0%;0.0%
+
+Accidents 5Y Rolling Avg =
+// Average yearly accidents over the 5 years ending at the last date in context
+VAR LastDate = MAX ( DimDate[date] )
+RETURN
+    DIVIDE (
+        CALCULATE ( [Accidents], DATESINPERIOD ( DimDate[date], LastDate, -5, YEAR ) ),
+        5
+    )
+// Format: #,0
+
+Fatal Accident Rate % 5Y Rolling =
+CALCULATE ( [Fatal Accident Rate %], DATESINPERIOD ( DimDate[date], MAX ( DimDate[date] ), -5, YEAR ) )
+// Format: 0.0%
+
+Accidents – First Decade in View =
+// Compares the earliest and latest decade currently selected — no years typed in
+VAR FirstDecade = CALCULATE ( MIN ( DimDate[decade] ), FILTER ( VALUES ( DimDate[decade] ), [Accidents] > 0 ) )
+RETURN CALCULATE ( [Accidents], DimDate[decade] = FirstDecade )
+// Format: #,0
+
+Accidents – Last Decade in View =
+VAR LastDecade = CALCULATE ( MAX ( DimDate[decade] ), FILTER ( VALUES ( DimDate[decade] ), [Accidents] > 0 ) )
+RETURN CALCULATE ( [Accidents], DimDate[decade] = LastDecade )
+// Format: #,0
+
+Worst Year (Fatalities) =
+VAR t = ADDCOLUMNS ( VALUES ( DimDate[year] ), "@f", [Fatalities] )
+RETURN MAXX ( TOPN ( 1, t, [@f], DESC ), DimDate[year] )
+// Format: 0
+
+Median Days to Report Publication =
+CALCULATE (
+    MEDIAN ( FactEvent[days_to_publication] ),
+    CROSSFILTER ( FactAircraft[event_key], FactEvent[event_key], BOTH )
+)
+// Format: #,0
+
+
+// -- Folder: 6 Ranking ---------------------------------------------------------
+
+Make Rank (Accidents) =
+// Only ranks manufacturers above the 'Min Accidents' What-If threshold (default 100) so tiny samples
+// don't top the chart; threshold is a report parameter, not a constant.
+VAR MinN = SELECTEDVALUE ( 'Min Accidents'[Min Accidents], 100 )
+RETURN
+    IF (
+        HASONEVALUE ( DimAircraft[make] ) && [Accidents] >= MinN,
+        RANKX ( FILTER ( ALLSELECTED ( DimAircraft[make] ), [Accidents] >= MinN ), [Accidents], , DESC, DENSE )
+    )
+// Format: 0
+
+Make Rank (Fatal Rate) =
+VAR MinN = SELECTEDVALUE ( 'Min Accidents'[Min Accidents], 100 )
+RETURN
+    IF (
+        HASONEVALUE ( DimAircraft[make] ) && [Accidents] >= MinN,
+        RANKX ( FILTER ( ALLSELECTED ( DimAircraft[make] ), [Accidents] >= MinN ), [Fatal Accident Rate %], , DESC, DENSE )
+    )
+// Format: 0
+
+Top N Filter (Accidents) =
+VAR N = SELECTEDVALUE ( 'Top N'[Top N], 10 )
+RETURN IF ( [Make Rank (Accidents)] <= N, 1, 0 )
+
+Phase Share of Fatal Accidents % =
+DIVIDE ( [Fatal Accidents], CALCULATE ( [Fatal Accidents], ALLSELECTED ( DimFlightContext[phase_of_flight] ) ) )
+// Format: 0.0%
+
+
+// -- Folder: 7 Labels ----------------------------------------------------------
+
+Title – Window =
+VAR y0 = CALCULATE ( MIN ( DimDate[year] ), FILTER ( VALUES ( DimDate[year] ), [Events] > 0 ) )
+VAR y1 = CALCULATE ( MAX ( DimDate[year] ), FILTER ( VALUES ( DimDate[year] ), [Events] > 0 ) )
+RETURN "NTSB occurrences " & y0 & "–" & y1
+
+Title – Selection =
+VAR Cat  = IF ( ISFILTERED ( DimAircraft[aircraft_category] ), CONCATENATEX ( VALUES ( DimAircraft[aircraft_category] ), DimAircraft[aircraft_category], ", " ), "All aircraft categories" )
+VAR Ctry = IF ( ISFILTERED ( DimLocation[country] ), CONCATENATEX ( VALUES ( DimLocation[country] ), DimLocation[country], ", " ), "All countries" )
+RETURN Cat & "  ·  " & Ctry
+
+Headline – Weather =
+// Narrative sentence computed from the data (used in a card): which weather condition is deadliest
+VAR t = FILTER ( ADDCOLUMNS ( VALUES ( DimFlightContext[weather_condition] ), "@r", [Fatal Accident Rate %], "@n", [Accidents] ),
+                 [@n] >= SELECTEDVALUE ( 'Min Accidents'[Min Accidents], 100 ) )
+VAR worst = TOPN ( 1, t, [@r], DESC )
+RETURN
+    "Accidents in " & MAXX ( worst, DimFlightContext[weather_condition] ) & " are fatal "
+        & FORMAT ( MAXX ( worst, [@r] ), "0%" ) & " of the time vs " & FORMAT ( [Fatal Accident Rate %], "0%" ) & " overall."
+
+
+// =============================================================================
+//  What-If parameters (Modeling → New parameter → Numeric range)
+//    'Min Accidents'  10 – 1000, step 10, default 100   (minimum sample for ranking/headlines)
+//    'Top N'          5 – 25, step 1, default 10
+// =============================================================================
+
+// =============================================================================
+//  Field parameter — lets the reader switch the trend chart's measure
+// =============================================================================
+// Trend Measure = {
+//     ( "Accidents",               NAMEOF ( '_Measures'[Accidents] ),               0 ),
+//     ( "Fatal accidents",         NAMEOF ( '_Measures'[Fatal Accidents] ),         1 ),
+//     ( "Fatal accident rate",     NAMEOF ( '_Measures'[Fatal Accident Rate %] ),   2 ),
+//     ( "Fatalities",              NAMEOF ( '_Measures'[Fatalities] ),              3 ),
+//     ( "Aircraft destroyed %",    NAMEOF ( '_Measures'[Aircraft Destroyed %] ),    4 )
+// }
+
+// =============================================================================
+//  Row-level security (optional demo) — role "Country Scoped" on DimLocation:
+//      DimLocation[country] IN CALCULATETABLE ( VALUES ( SecurityUserCountry[country] ),
+//                                SecurityUserCountry[user_email] = LOWER ( USERPRINCIPALNAME () ) )
+//  SecurityUserCountry is loaded from config/security_user_country.csv.
+// =============================================================================

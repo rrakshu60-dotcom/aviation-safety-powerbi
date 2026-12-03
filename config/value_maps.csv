@@ -1,0 +1,37 @@
+logical_name,source_value,standard_value
+weather_condition,VMC,Visual (VMC)
+weather_condition,IMC,Instrument (IMC)
+weather_condition,UNK,Unknown
+weather_condition,Unk,Unknown
+aircraft_damage,Unknown,Unknown
+engine_type,UNK,Unknown
+engine_type,NONE,None
+engine_type,LR,Unknown
+far_description,091,Part 91: General Aviation
+far_description,091K,Part 91 Subpart K: Fractional
+far_description,121,Part 121: Air Carrier
+far_description,125,Part 125: 20+ Pax / 6000+ lbs
+far_description,129,Part 129: Foreign
+far_description,133,Part 133: Rotorcraft Ext. Load
+far_description,135,Part 135: Air Taxi & Commuter
+far_description,137,Part 137: Agricultural
+far_description,103,Part 103: Ultralight
+far_description,107,Part 107: Small UAS
+far_description,437,Part 437: Commercial Space Flight
+far_description,NUSC,Non-U.S. Commercial
+far_description,NUSN,Non-U.S. Non-Commercial
+far_description,PUBU,Public Use
+far_description,ARMF,Armed Forces
+far_description,UNK,Unknown
+schedule,SCHD,Scheduled
+schedule,NSCH,Non-scheduled
+schedule,UNK,Unknown
+aircraft_category,WSFT,Weight-Shift
+aircraft_category,ULTR,Ultralight
+amateur_built,Yes,Amateur-built
+amateur_built,No,Type-certificated
+far_description,"Non-U.S., Non-Commercial",Non-U.S. Non-Commercial
+far_description,"Non-U.S., Commercial",Non-U.S. Commercial
+far_description,"Part 125: 20+ Pax,6000+ lbs",Part 125: 20+ Pax / 6000+ lbs
+far_description,Public Aircraft,Public Use
+far_description,Part 91F: Special Flt Ops.,Part 91F: Special Flight Ops

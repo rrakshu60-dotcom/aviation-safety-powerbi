@@ -1,0 +1,1410 @@
+context_key,phase_of_flight,purpose_of_flight,weather_condition,far_description,schedule,operation_class
+1,Approach,Aerial Application,Instrument (IMC),Not reported,Not reported,General / other
+2,Approach,Aerial Application,Visual (VMC),Not reported,Not reported,General / other
+3,Approach,Aerial Application,Visual (VMC),Not reported,Unknown,General / other
+4,Approach,Aerial Application,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+5,Approach,Aerial Application,Visual (VMC),Part 137: Agricultural,Unknown,General / other
+6,Approach,Aerial Observation,Instrument (IMC),Not reported,Not reported,General / other
+7,Approach,Aerial Observation,Visual (VMC),Not reported,Not reported,General / other
+8,Approach,Aerial Observation,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+9,Approach,Air Race/show,Visual (VMC),Not reported,Not reported,General / other
+10,Approach,Business,Instrument (IMC),Not reported,Not reported,General / other
+11,Approach,Business,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+12,Approach,Business,Instrument (IMC),Part 91: General Aviation,Unknown,General / other
+13,Approach,Business,Not reported,Not reported,Not reported,General / other
+14,Approach,Business,Unknown,Not reported,Not reported,General / other
+15,Approach,Business,Unknown,Part 91: General Aviation,Not reported,General / other
+16,Approach,Business,Visual (VMC),Not reported,Not reported,General / other
+17,Approach,Business,Visual (VMC),Not reported,Unknown,General / other
+18,Approach,Business,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+19,Approach,Executive/corporate,Instrument (IMC),Not reported,Not reported,General / other
+20,Approach,Executive/corporate,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+21,Approach,Executive/corporate,Visual (VMC),Not reported,Not reported,General / other
+22,Approach,Executive/corporate,Visual (VMC),Not reported,Unknown,General / other
+23,Approach,Executive/corporate,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+24,Approach,Executive/corporate,Visual (VMC),Part 91F: Special Flight Ops,Unknown,General / other
+25,Approach,Ferry,Instrument (IMC),Not reported,Not reported,General / other
+26,Approach,Ferry,Visual (VMC),Not reported,Not reported,General / other
+27,Approach,Ferry,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+28,Approach,Flight Test,Visual (VMC),Not reported,Not reported,General / other
+29,Approach,Flight Test,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+30,Approach,Instructional,Instrument (IMC),Not reported,Not reported,General / other
+31,Approach,Instructional,Unknown,Not reported,Not reported,General / other
+32,Approach,Instructional,Unknown,Part 91: General Aviation,Not reported,General / other
+33,Approach,Instructional,Visual (VMC),Not reported,Not reported,General / other
+34,Approach,Instructional,Visual (VMC),Not reported,Unknown,General / other
+35,Approach,Instructional,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+36,Approach,Not reported,Instrument (IMC),Not reported,Non-scheduled,General / other
+37,Approach,Not reported,Instrument (IMC),Not reported,Scheduled,Commercial
+38,Approach,Not reported,Instrument (IMC),Part 121: Air Carrier,Scheduled,Commercial
+39,Approach,Not reported,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+40,Approach,Not reported,Visual (VMC),Not reported,Non-scheduled,General / other
+41,Approach,Not reported,Visual (VMC),Not reported,Scheduled,Commercial
+42,Approach,Not reported,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+43,Approach,Not reported,Visual (VMC),Part 133: Rotorcraft Ext. Load,Not reported,General / other
+44,Approach,Not reported,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+45,Approach,Not reported,Visual (VMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+46,Approach,Other Work Use,Visual (VMC),Not reported,Not reported,General / other
+47,Approach,Other Work Use,Visual (VMC),Not reported,Unknown,General / other
+48,Approach,Other Work Use,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+49,Approach,Personal,Instrument (IMC),Not reported,Not reported,General / other
+50,Approach,Personal,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+51,Approach,Personal,Not reported,Not reported,Not reported,General / other
+52,Approach,Personal,Unknown,Not reported,Not reported,General / other
+53,Approach,Personal,Unknown,Part 91: General Aviation,Not reported,General / other
+54,Approach,Personal,Visual (VMC),Not reported,Not reported,General / other
+55,Approach,Personal,Visual (VMC),Not reported,Unknown,General / other
+56,Approach,Personal,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+57,Approach,Positioning,Instrument (IMC),Not reported,Not reported,General / other
+58,Approach,Positioning,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+59,Approach,Positioning,Unknown,Not reported,Not reported,General / other
+60,Approach,Positioning,Visual (VMC),Not reported,Not reported,General / other
+61,Approach,Positioning,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+62,Approach,Public Aircraft,Instrument (IMC),Not reported,Not reported,General / other
+63,Approach,Public Aircraft,Visual (VMC),Not reported,Not reported,General / other
+64,Approach,Public Aircraft,Visual (VMC),Not reported,Unknown,General / other
+65,Approach,Public Aircraft,Visual (VMC),Public Use,Not reported,General / other
+66,Approach,Public Aircraft - State,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+67,Approach,Skydiving,Visual (VMC),Not reported,Not reported,General / other
+68,Approach,Skydiving,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+69,Approach,Unknown,Instrument (IMC),Not reported,Non-scheduled,General / other
+70,Approach,Unknown,Instrument (IMC),Not reported,Not reported,General / other
+71,Approach,Unknown,Instrument (IMC),Not reported,Scheduled,Commercial
+72,Approach,Unknown,Instrument (IMC),Not reported,Unknown,General / other
+73,Approach,Unknown,Instrument (IMC),Part 121: Air Carrier,Scheduled,Commercial
+74,Approach,Unknown,Instrument (IMC),Part 129: Foreign,Scheduled,Commercial
+75,Approach,Unknown,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+76,Approach,Unknown,Instrument (IMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+77,Approach,Unknown,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+78,Approach,Unknown,Unknown,Not reported,Non-scheduled,General / other
+79,Approach,Unknown,Unknown,Part 91: General Aviation,Not reported,General / other
+80,Approach,Unknown,Unknown,Unknown,Unknown,General / other
+81,Approach,Unknown,Visual (VMC),Not reported,Non-scheduled,General / other
+82,Approach,Unknown,Visual (VMC),Not reported,Not reported,General / other
+83,Approach,Unknown,Visual (VMC),Not reported,Scheduled,Commercial
+84,Approach,Unknown,Visual (VMC),Not reported,Unknown,General / other
+85,Approach,Unknown,Visual (VMC),Part 121: Air Carrier,Non-scheduled,Commercial
+86,Approach,Unknown,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+87,Approach,Unknown,Visual (VMC),Part 125: 20+ Pax / 6000+ lbs,Non-scheduled,General / other
+88,Approach,Unknown,Visual (VMC),Part 133: Rotorcraft Ext. Load,Unknown,General / other
+89,Approach,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+90,Approach,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+91,Approach,Unknown,Visual (VMC),Part 137: Agricultural,Unknown,General / other
+92,Approach,Unknown,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+93,Climb,Aerial Application,Unknown,Not reported,Unknown,General / other
+94,Climb,Aerial Application,Visual (VMC),Not reported,Not reported,General / other
+95,Climb,Aerial Application,Visual (VMC),Not reported,Unknown,General / other
+96,Climb,Aerial Application,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+97,Climb,Aerial Application,Visual (VMC),Part 137: Agricultural,Unknown,General / other
+98,Climb,Aerial Observation,Visual (VMC),Not reported,Not reported,General / other
+99,Climb,Air Drop,Visual (VMC),Not reported,Not reported,General / other
+100,Climb,Air Race/show,Visual (VMC),Not reported,Not reported,General / other
+101,Climb,Business,Instrument (IMC),Not reported,Not reported,General / other
+102,Climb,Business,Instrument (IMC),Not reported,Unknown,General / other
+103,Climb,Business,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+104,Climb,Business,Unknown,Not reported,Not reported,General / other
+105,Climb,Business,Visual (VMC),Not reported,Not reported,General / other
+106,Climb,Business,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+107,Climb,Executive/corporate,Instrument (IMC),Not reported,Not reported,General / other
+108,Climb,Executive/corporate,Visual (VMC),Not reported,Not reported,General / other
+109,Climb,Executive/corporate,Visual (VMC),Not reported,Unknown,General / other
+110,Climb,Ferry,Instrument (IMC),Not reported,Not reported,General / other
+111,Climb,Ferry,Visual (VMC),Not reported,Not reported,General / other
+112,Climb,Ferry,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+113,Climb,Flight Test,Visual (VMC),Not reported,Not reported,General / other
+114,Climb,Instructional,Instrument (IMC),Not reported,Not reported,General / other
+115,Climb,Instructional,Not reported,Not reported,Not reported,General / other
+116,Climb,Instructional,Visual (VMC),Not reported,Not reported,General / other
+117,Climb,Instructional,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+118,Climb,Not reported,Instrument (IMC),Not reported,Non-scheduled,General / other
+119,Climb,Not reported,Instrument (IMC),Not reported,Scheduled,Commercial
+120,Climb,Not reported,Instrument (IMC),Part 121: Air Carrier,Scheduled,Commercial
+121,Climb,Not reported,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+122,Climb,Not reported,Not reported,Not reported,Scheduled,Commercial
+123,Climb,Not reported,Visual (VMC),Not reported,Non-scheduled,General / other
+124,Climb,Not reported,Visual (VMC),Not reported,Scheduled,Commercial
+125,Climb,Not reported,Visual (VMC),Part 121: Air Carrier,Non-scheduled,Commercial
+126,Climb,Not reported,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+127,Climb,Not reported,Visual (VMC),Part 129: Foreign,Scheduled,Commercial
+128,Climb,Not reported,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+129,Climb,Other Work Use,Instrument (IMC),Not reported,Not reported,General / other
+130,Climb,Other Work Use,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+131,Climb,Other Work Use,Visual (VMC),Not reported,Not reported,General / other
+132,Climb,Other Work Use,Visual (VMC),Not reported,Unknown,General / other
+133,Climb,Other Work Use,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+134,Climb,Personal,Instrument (IMC),Not reported,Not reported,General / other
+135,Climb,Personal,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+136,Climb,Personal,Unknown,Not reported,Not reported,General / other
+137,Climb,Personal,Unknown,Part 91: General Aviation,Not reported,General / other
+138,Climb,Personal,Visual (VMC),Not reported,Not reported,General / other
+139,Climb,Personal,Visual (VMC),Not reported,Unknown,General / other
+140,Climb,Personal,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+141,Climb,Positioning,Instrument (IMC),Not reported,Not reported,General / other
+142,Climb,Positioning,Not reported,Part 91: General Aviation,Not reported,General / other
+143,Climb,Positioning,Visual (VMC),Not reported,Not reported,General / other
+144,Climb,Positioning,Visual (VMC),Not reported,Unknown,General / other
+145,Climb,Positioning,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+146,Climb,Public Aircraft,Instrument (IMC),Not reported,Not reported,General / other
+147,Climb,Public Aircraft,Unknown,Not reported,Unknown,General / other
+148,Climb,Public Aircraft,Visual (VMC),Not reported,Not reported,General / other
+149,Climb,Public Aircraft,Visual (VMC),Not reported,Unknown,General / other
+150,Climb,Public Aircraft,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+151,Climb,Public Aircraft - Federal,Visual (VMC),Not reported,Not reported,General / other
+152,Climb,Skydiving,Visual (VMC),Not reported,Not reported,General / other
+153,Climb,Skydiving,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+154,Climb,Unknown,Instrument (IMC),Not reported,Non-scheduled,General / other
+155,Climb,Unknown,Instrument (IMC),Not reported,Not reported,General / other
+156,Climb,Unknown,Instrument (IMC),Not reported,Scheduled,Commercial
+157,Climb,Unknown,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+158,Climb,Unknown,Instrument (IMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+159,Climb,Unknown,Not reported,Not reported,Non-scheduled,General / other
+160,Climb,Unknown,Not reported,Part 91: General Aviation,Not reported,General / other
+161,Climb,Unknown,Unknown,Not reported,Non-scheduled,General / other
+162,Climb,Unknown,Unknown,Not reported,Scheduled,Commercial
+163,Climb,Unknown,Visual (VMC),Not reported,Non-scheduled,General / other
+164,Climb,Unknown,Visual (VMC),Not reported,Not reported,General / other
+165,Climb,Unknown,Visual (VMC),Not reported,Scheduled,Commercial
+166,Climb,Unknown,Visual (VMC),Not reported,Unknown,General / other
+167,Climb,Unknown,Visual (VMC),Part 121: Air Carrier,Non-scheduled,Commercial
+168,Climb,Unknown,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+169,Climb,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+170,Climb,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+171,Climb,Unknown,Visual (VMC),Part 137: Agricultural,Unknown,General / other
+172,Climb,Unknown,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+173,Cruise,Aerial Application,Instrument (IMC),Not reported,Not reported,General / other
+174,Cruise,Aerial Application,Instrument (IMC),Not reported,Unknown,General / other
+175,Cruise,Aerial Application,Unknown,Not reported,Unknown,General / other
+176,Cruise,Aerial Application,Visual (VMC),Not reported,Not reported,General / other
+177,Cruise,Aerial Application,Visual (VMC),Not reported,Unknown,General / other
+178,Cruise,Aerial Application,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+179,Cruise,Aerial Application,Visual (VMC),Part 137: Agricultural,Unknown,General / other
+180,Cruise,Aerial Observation,Instrument (IMC),Not reported,Not reported,General / other
+181,Cruise,Aerial Observation,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+182,Cruise,Aerial Observation,Unknown,Not reported,Not reported,General / other
+183,Cruise,Aerial Observation,Visual (VMC),Not reported,Not reported,General / other
+184,Cruise,Aerial Observation,Visual (VMC),Not reported,Unknown,General / other
+185,Cruise,Aerial Observation,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+186,Cruise,Aerial Observation,Visual (VMC),Public Use,Not reported,General / other
+187,Cruise,Air Race/show,Visual (VMC),Not reported,Not reported,General / other
+188,Cruise,Air Race/show,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+189,Cruise,Banner Tow,Visual (VMC),Not reported,Not reported,General / other
+190,Cruise,Banner Tow,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+191,Cruise,Business,Instrument (IMC),Not reported,Not reported,General / other
+192,Cruise,Business,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+193,Cruise,Business,Not reported,Not reported,Not reported,General / other
+194,Cruise,Business,Unknown,Not reported,Not reported,General / other
+195,Cruise,Business,Unknown,Part 91: General Aviation,Not reported,General / other
+196,Cruise,Business,Visual (VMC),Not reported,Not reported,General / other
+197,Cruise,Business,Visual (VMC),Not reported,Unknown,General / other
+198,Cruise,Business,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+199,Cruise,Executive/corporate,Instrument (IMC),Not reported,Not reported,General / other
+200,Cruise,Executive/corporate,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+201,Cruise,Executive/corporate,Unknown,Not reported,Not reported,General / other
+202,Cruise,Executive/corporate,Visual (VMC),Not reported,Not reported,General / other
+203,Cruise,Executive/corporate,Visual (VMC),Not reported,Unknown,General / other
+204,Cruise,Executive/corporate,Visual (VMC),Part 125: 20+ Pax / 6000+ lbs,Unknown,General / other
+205,Cruise,Executive/corporate,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+206,Cruise,External Load,Visual (VMC),Not reported,Not reported,General / other
+207,Cruise,Ferry,Instrument (IMC),Not reported,Not reported,General / other
+208,Cruise,Ferry,Instrument (IMC),Not reported,Unknown,General / other
+209,Cruise,Ferry,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+210,Cruise,Ferry,Unknown,Not reported,Not reported,General / other
+211,Cruise,Ferry,Visual (VMC),Not reported,Not reported,General / other
+212,Cruise,Ferry,Visual (VMC),Not reported,Unknown,General / other
+213,Cruise,Ferry,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+214,Cruise,Ferry,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+215,Cruise,Firefighting,Visual (VMC),Not reported,Not reported,General / other
+216,Cruise,Flight Test,Visual (VMC),Not reported,Not reported,General / other
+217,Cruise,Flight Test,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+218,Cruise,Instructional,Instrument (IMC),Not reported,Not reported,General / other
+219,Cruise,Instructional,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+220,Cruise,Instructional,Unknown,Not reported,Not reported,General / other
+221,Cruise,Instructional,Unknown,Part 91: General Aviation,Not reported,General / other
+222,Cruise,Instructional,Visual (VMC),Not reported,Not reported,General / other
+223,Cruise,Instructional,Visual (VMC),Not reported,Unknown,General / other
+224,Cruise,Instructional,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+225,Cruise,Not reported,Instrument (IMC),Not reported,Non-scheduled,General / other
+226,Cruise,Not reported,Instrument (IMC),Not reported,Not reported,General / other
+227,Cruise,Not reported,Instrument (IMC),Not reported,Scheduled,Commercial
+228,Cruise,Not reported,Instrument (IMC),Part 129: Foreign,Scheduled,Commercial
+229,Cruise,Not reported,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+230,Cruise,Not reported,Instrument (IMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+231,Cruise,Not reported,Not reported,Not reported,Scheduled,Commercial
+232,Cruise,Not reported,Not reported,Part 121: Air Carrier,Scheduled,Commercial
+233,Cruise,Not reported,Unknown,Not reported,Non-scheduled,General / other
+234,Cruise,Not reported,Visual (VMC),Not reported,Non-scheduled,General / other
+235,Cruise,Not reported,Visual (VMC),Not reported,Not reported,General / other
+236,Cruise,Not reported,Visual (VMC),Not reported,Scheduled,Commercial
+237,Cruise,Not reported,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+238,Cruise,Not reported,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+239,Cruise,Not reported,Visual (VMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+240,Cruise,Other Work Use,Instrument (IMC),Not reported,Not reported,General / other
+241,Cruise,Other Work Use,Visual (VMC),Not reported,Not reported,General / other
+242,Cruise,Other Work Use,Visual (VMC),Not reported,Unknown,General / other
+243,Cruise,Other Work Use,Visual (VMC),Part 125: 20+ Pax / 6000+ lbs,Not reported,General / other
+244,Cruise,Other Work Use,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+245,Cruise,Personal,Instrument (IMC),Not reported,Not reported,General / other
+246,Cruise,Personal,Instrument (IMC),Not reported,Unknown,General / other
+247,Cruise,Personal,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+248,Cruise,Personal,Not reported,Not reported,Not reported,General / other
+249,Cruise,Personal,Unknown,Not reported,Not reported,General / other
+250,Cruise,Personal,Unknown,Part 91: General Aviation,Not reported,General / other
+251,Cruise,Personal,Visual (VMC),Not reported,Not reported,General / other
+252,Cruise,Personal,Visual (VMC),Not reported,Unknown,General / other
+253,Cruise,Personal,Visual (VMC),Part 133: Rotorcraft Ext. Load,Not reported,General / other
+254,Cruise,Personal,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+255,Cruise,Positioning,Instrument (IMC),Not reported,Not reported,General / other
+256,Cruise,Positioning,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+257,Cruise,Positioning,Not reported,Not reported,Not reported,General / other
+258,Cruise,Positioning,Unknown,Not reported,Not reported,General / other
+259,Cruise,Positioning,Visual (VMC),Not reported,Not reported,General / other
+260,Cruise,Positioning,Visual (VMC),Not reported,Unknown,General / other
+261,Cruise,Positioning,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+262,Cruise,Public Aircraft,Instrument (IMC),Not reported,Not reported,General / other
+263,Cruise,Public Aircraft,Instrument (IMC),Not reported,Unknown,General / other
+264,Cruise,Public Aircraft,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+265,Cruise,Public Aircraft,Unknown,Not reported,Not reported,General / other
+266,Cruise,Public Aircraft,Visual (VMC),Not reported,Not reported,General / other
+267,Cruise,Public Aircraft,Visual (VMC),Not reported,Unknown,General / other
+268,Cruise,Public Aircraft - Federal,Visual (VMC),Not reported,Not reported,General / other
+269,Cruise,Public Aircraft - Local,Visual (VMC),Not reported,Not reported,General / other
+270,Cruise,Public Aircraft - Local,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+271,Cruise,Skydiving,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+272,Cruise,Unknown,Instrument (IMC),Not reported,Non-scheduled,General / other
+273,Cruise,Unknown,Instrument (IMC),Not reported,Not reported,General / other
+274,Cruise,Unknown,Instrument (IMC),Not reported,Scheduled,Commercial
+275,Cruise,Unknown,Instrument (IMC),Not reported,Unknown,General / other
+276,Cruise,Unknown,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+277,Cruise,Unknown,Instrument (IMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+278,Cruise,Unknown,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+279,Cruise,Unknown,Unknown,Not reported,Non-scheduled,General / other
+280,Cruise,Unknown,Unknown,Not reported,Not reported,General / other
+281,Cruise,Unknown,Unknown,Not reported,Scheduled,Commercial
+282,Cruise,Unknown,Unknown,Part 121: Air Carrier,Scheduled,Commercial
+283,Cruise,Unknown,Unknown,Part 91: General Aviation,Not reported,General / other
+284,Cruise,Unknown,Unknown,Unknown,Non-scheduled,General / other
+285,Cruise,Unknown,Visual (VMC),Not reported,Non-scheduled,General / other
+286,Cruise,Unknown,Visual (VMC),Not reported,Not reported,General / other
+287,Cruise,Unknown,Visual (VMC),Not reported,Scheduled,Commercial
+288,Cruise,Unknown,Visual (VMC),Not reported,Unknown,General / other
+289,Cruise,Unknown,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+290,Cruise,Unknown,Visual (VMC),Part 133: Rotorcraft Ext. Load,Unknown,General / other
+291,Cruise,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+292,Cruise,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+293,Cruise,Unknown,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+294,Cruise,Unknown,Visual (VMC),Part 137: Agricultural,Unknown,General / other
+295,Cruise,Unknown,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+296,Cruise,Unknown,Visual (VMC),Unknown,Unknown,General / other
+297,Descent,Aerial Application,Instrument (IMC),Not reported,Unknown,General / other
+298,Descent,Aerial Application,Visual (VMC),Not reported,Not reported,General / other
+299,Descent,Aerial Application,Visual (VMC),Not reported,Unknown,General / other
+300,Descent,Aerial Application,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+301,Descent,Aerial Application,Visual (VMC),Part 137: Agricultural,Unknown,General / other
+302,Descent,Aerial Observation,Instrument (IMC),Not reported,Not reported,General / other
+303,Descent,Aerial Observation,Visual (VMC),Not reported,Not reported,General / other
+304,Descent,Aerial Observation,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+305,Descent,Air Race/show,Visual (VMC),Not reported,Not reported,General / other
+306,Descent,Air Race/show,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+307,Descent,Business,Instrument (IMC),Not reported,Not reported,General / other
+308,Descent,Business,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+309,Descent,Business,Unknown,Not reported,Not reported,General / other
+310,Descent,Business,Visual (VMC),Not reported,Not reported,General / other
+311,Descent,Business,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+312,Descent,Executive/corporate,Instrument (IMC),Not reported,Not reported,General / other
+313,Descent,Executive/corporate,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+314,Descent,Executive/corporate,Visual (VMC),Not reported,Not reported,General / other
+315,Descent,Executive/corporate,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+316,Descent,Ferry,Instrument (IMC),Not reported,Not reported,General / other
+317,Descent,Ferry,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+318,Descent,Ferry,Visual (VMC),Not reported,Not reported,General / other
+319,Descent,Ferry,Visual (VMC),Not reported,Unknown,General / other
+320,Descent,Flight Test,Visual (VMC),Not reported,Not reported,General / other
+321,Descent,Flight Test,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+322,Descent,Glider Tow,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+323,Descent,Instructional,Instrument (IMC),Not reported,Not reported,General / other
+324,Descent,Instructional,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+325,Descent,Instructional,Unknown,Part 91: General Aviation,Not reported,General / other
+326,Descent,Instructional,Visual (VMC),Not reported,Not reported,General / other
+327,Descent,Instructional,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+328,Descent,Not reported,Instrument (IMC),Not reported,Non-scheduled,General / other
+329,Descent,Not reported,Instrument (IMC),Not reported,Scheduled,Commercial
+330,Descent,Not reported,Instrument (IMC),Part 135: Air Taxi & Commuter,Not reported,Commercial
+331,Descent,Not reported,Not reported,Part 129: Foreign,Scheduled,Commercial
+332,Descent,Not reported,Visual (VMC),Not reported,Non-scheduled,General / other
+333,Descent,Not reported,Visual (VMC),Not reported,Scheduled,Commercial
+334,Descent,Not reported,Visual (VMC),Part 121: Air Carrier,Non-scheduled,Commercial
+335,Descent,Not reported,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+336,Descent,Not reported,Visual (VMC),Part 91 Subpart K: Fractional,Not reported,General / other
+337,Descent,Other Work Use,Instrument (IMC),Not reported,Not reported,General / other
+338,Descent,Other Work Use,Visual (VMC),Not reported,Not reported,General / other
+339,Descent,Other Work Use,Visual (VMC),Not reported,Unknown,General / other
+340,Descent,Other Work Use,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+341,Descent,Personal,Instrument (IMC),Not reported,Not reported,General / other
+342,Descent,Personal,Instrument (IMC),Not reported,Unknown,General / other
+343,Descent,Personal,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+344,Descent,Personal,Unknown,Not reported,Not reported,General / other
+345,Descent,Personal,Unknown,Part 91: General Aviation,Not reported,General / other
+346,Descent,Personal,Visual (VMC),Not reported,Not reported,General / other
+347,Descent,Personal,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+348,Descent,Positioning,Instrument (IMC),Not reported,Not reported,General / other
+349,Descent,Positioning,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+350,Descent,Positioning,Visual (VMC),Not reported,Not reported,General / other
+351,Descent,Positioning,Visual (VMC),Not reported,Unknown,General / other
+352,Descent,Positioning,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+353,Descent,Public Aircraft,Instrument (IMC),Not reported,Not reported,General / other
+354,Descent,Public Aircraft,Unknown,Not reported,Unknown,General / other
+355,Descent,Public Aircraft,Visual (VMC),Not reported,Not reported,General / other
+356,Descent,Public Aircraft,Visual (VMC),Not reported,Unknown,General / other
+357,Descent,Public Aircraft,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+358,Descent,Public Aircraft,Visual (VMC),Public Use,Not reported,General / other
+359,Descent,Public Aircraft - Federal,Visual (VMC),Not reported,Not reported,General / other
+360,Descent,Public Aircraft - State,Visual (VMC),Not reported,Not reported,General / other
+361,Descent,Skydiving,Visual (VMC),Not reported,Not reported,General / other
+362,Descent,Skydiving,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+363,Descent,Unknown,Instrument (IMC),Not reported,Non-scheduled,General / other
+364,Descent,Unknown,Instrument (IMC),Not reported,Scheduled,Commercial
+365,Descent,Unknown,Instrument (IMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+366,Descent,Unknown,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+367,Descent,Unknown,Unknown,Not reported,Non-scheduled,General / other
+368,Descent,Unknown,Unknown,Not reported,Scheduled,Commercial
+369,Descent,Unknown,Visual (VMC),Not reported,Non-scheduled,General / other
+370,Descent,Unknown,Visual (VMC),Not reported,Not reported,General / other
+371,Descent,Unknown,Visual (VMC),Not reported,Scheduled,Commercial
+372,Descent,Unknown,Visual (VMC),Not reported,Unknown,General / other
+373,Descent,Unknown,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+374,Descent,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+375,Descent,Unknown,Visual (VMC),Part 137: Agricultural,Unknown,General / other
+376,Descent,Unknown,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+377,Go-around,Aerial Application,Visual (VMC),Not reported,Not reported,General / other
+378,Go-around,Aerial Application,Visual (VMC),Not reported,Unknown,General / other
+379,Go-around,Aerial Observation,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+380,Go-around,Business,Instrument (IMC),Not reported,Not reported,General / other
+381,Go-around,Business,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+382,Go-around,Business,Visual (VMC),Not reported,Not reported,General / other
+383,Go-around,Business,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+384,Go-around,Executive/corporate,Instrument (IMC),Not reported,Not reported,General / other
+385,Go-around,Executive/corporate,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+386,Go-around,Executive/corporate,Visual (VMC),Not reported,Not reported,General / other
+387,Go-around,Ferry,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+388,Go-around,Ferry,Visual (VMC),Not reported,Not reported,General / other
+389,Go-around,Ferry,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+390,Go-around,Flight Test,Visual (VMC),Not reported,Not reported,General / other
+391,Go-around,Flight Test,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+392,Go-around,Instructional,Instrument (IMC),Not reported,Not reported,General / other
+393,Go-around,Instructional,Unknown,Not reported,Not reported,General / other
+394,Go-around,Instructional,Visual (VMC),Not reported,Not reported,General / other
+395,Go-around,Instructional,Visual (VMC),Not reported,Unknown,General / other
+396,Go-around,Instructional,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+397,Go-around,Not reported,Instrument (IMC),Not reported,Non-scheduled,General / other
+398,Go-around,Not reported,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+399,Go-around,Not reported,Visual (VMC),Not reported,Non-scheduled,General / other
+400,Go-around,Not reported,Visual (VMC),Not reported,Scheduled,Commercial
+401,Go-around,Other Work Use,Visual (VMC),Not reported,Not reported,General / other
+402,Go-around,Other Work Use,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+403,Go-around,Personal,Instrument (IMC),Not reported,Not reported,General / other
+404,Go-around,Personal,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+405,Go-around,Personal,Unknown,Not reported,Not reported,General / other
+406,Go-around,Personal,Visual (VMC),Not reported,Not reported,General / other
+407,Go-around,Personal,Visual (VMC),Not reported,Unknown,General / other
+408,Go-around,Personal,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+409,Go-around,Positioning,Instrument (IMC),Not reported,Not reported,General / other
+410,Go-around,Positioning,Visual (VMC),Not reported,Not reported,General / other
+411,Go-around,Positioning,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+412,Go-around,Public Aircraft,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+413,Go-around,Public Aircraft,Visual (VMC),Not reported,Not reported,General / other
+414,Go-around,Skydiving,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+415,Go-around,Unknown,Instrument (IMC),Not reported,Non-scheduled,General / other
+416,Go-around,Unknown,Instrument (IMC),Not reported,Not reported,General / other
+417,Go-around,Unknown,Instrument (IMC),Not reported,Scheduled,Commercial
+418,Go-around,Unknown,Instrument (IMC),Part 121: Air Carrier,Scheduled,Commercial
+419,Go-around,Unknown,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+420,Go-around,Unknown,Visual (VMC),Not reported,Non-scheduled,General / other
+421,Go-around,Unknown,Visual (VMC),Not reported,Not reported,General / other
+422,Go-around,Unknown,Visual (VMC),Not reported,Scheduled,Commercial
+423,Go-around,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+424,Go-around,Unknown,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+425,Landing,Aerial Application,Unknown,Not reported,Unknown,General / other
+426,Landing,Aerial Application,Visual (VMC),Not reported,Not reported,General / other
+427,Landing,Aerial Application,Visual (VMC),Not reported,Unknown,General / other
+428,Landing,Aerial Application,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+429,Landing,Aerial Application,Visual (VMC),Part 137: Agricultural,Unknown,General / other
+430,Landing,Aerial Observation,Visual (VMC),Not reported,Not reported,General / other
+431,Landing,Aerial Observation,Visual (VMC),Not reported,Unknown,General / other
+432,Landing,Aerial Observation,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+433,Landing,Air Race/show,Visual (VMC),Not reported,Not reported,General / other
+434,Landing,Air Race/show,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+435,Landing,Banner Tow,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+436,Landing,Business,Instrument (IMC),Not reported,Not reported,General / other
+437,Landing,Business,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+438,Landing,Business,Unknown,Not reported,Not reported,General / other
+439,Landing,Business,Visual (VMC),Not reported,Not reported,General / other
+440,Landing,Business,Visual (VMC),Not reported,Unknown,General / other
+441,Landing,Business,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+442,Landing,Executive/corporate,Instrument (IMC),Not reported,Not reported,General / other
+443,Landing,Executive/corporate,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+444,Landing,Executive/corporate,Visual (VMC),Not reported,Not reported,General / other
+445,Landing,Executive/corporate,Visual (VMC),Not reported,Unknown,General / other
+446,Landing,Executive/corporate,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+447,Landing,Ferry,Instrument (IMC),Not reported,Not reported,General / other
+448,Landing,Ferry,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+449,Landing,Ferry,Visual (VMC),Not reported,Not reported,General / other
+450,Landing,Ferry,Visual (VMC),Not reported,Unknown,General / other
+451,Landing,Ferry,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+452,Landing,Flight Test,Instrument (IMC),Not reported,Not reported,General / other
+453,Landing,Flight Test,Visual (VMC),Not reported,Not reported,General / other
+454,Landing,Flight Test,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+455,Landing,Glider Tow,Visual (VMC),Not reported,Not reported,General / other
+456,Landing,Instructional,Instrument (IMC),Not reported,Not reported,General / other
+457,Landing,Instructional,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+458,Landing,Instructional,Unknown,Not reported,Not reported,General / other
+459,Landing,Instructional,Unknown,Part 91: General Aviation,Not reported,General / other
+460,Landing,Instructional,Visual (VMC),Not reported,Not reported,General / other
+461,Landing,Instructional,Visual (VMC),Not reported,Unknown,General / other
+462,Landing,Instructional,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+463,Landing,Not reported,Instrument (IMC),Not reported,Non-scheduled,General / other
+464,Landing,Not reported,Instrument (IMC),Not reported,Scheduled,Commercial
+465,Landing,Not reported,Instrument (IMC),Part 121: Air Carrier,Scheduled,Commercial
+466,Landing,Not reported,Instrument (IMC),Part 129: Foreign,Scheduled,Commercial
+467,Landing,Not reported,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+468,Landing,Not reported,Visual (VMC),Not reported,Non-scheduled,General / other
+469,Landing,Not reported,Visual (VMC),Not reported,Not reported,General / other
+470,Landing,Not reported,Visual (VMC),Not reported,Scheduled,Commercial
+471,Landing,Not reported,Visual (VMC),Part 121: Air Carrier,Non-scheduled,Commercial
+472,Landing,Not reported,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+473,Landing,Not reported,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+474,Landing,Not reported,Visual (VMC),Unknown,Non-scheduled,General / other
+475,Landing,Other Work Use,Visual (VMC),Not reported,Not reported,General / other
+476,Landing,Other Work Use,Visual (VMC),Not reported,Unknown,General / other
+477,Landing,Other Work Use,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+478,Landing,Personal,Instrument (IMC),Not reported,Not reported,General / other
+479,Landing,Personal,Instrument (IMC),Not reported,Unknown,General / other
+480,Landing,Personal,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+481,Landing,Personal,Not reported,Not reported,Not reported,General / other
+482,Landing,Personal,Unknown,Not reported,Not reported,General / other
+483,Landing,Personal,Unknown,Part 91: General Aviation,Not reported,General / other
+484,Landing,Personal,Visual (VMC),Not reported,Not reported,General / other
+485,Landing,Personal,Visual (VMC),Not reported,Unknown,General / other
+486,Landing,Personal,Visual (VMC),Part 91: General Aviation,Non-scheduled,General / other
+487,Landing,Personal,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+488,Landing,Positioning,Instrument (IMC),Not reported,Not reported,General / other
+489,Landing,Positioning,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+490,Landing,Positioning,Visual (VMC),Not reported,Not reported,General / other
+491,Landing,Positioning,Visual (VMC),Not reported,Unknown,General / other
+492,Landing,Positioning,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+493,Landing,Public Aircraft,Instrument (IMC),Not reported,Not reported,General / other
+494,Landing,Public Aircraft,Unknown,Public Use,Unknown,General / other
+495,Landing,Public Aircraft,Visual (VMC),Not reported,Not reported,General / other
+496,Landing,Public Aircraft,Visual (VMC),Not reported,Unknown,General / other
+497,Landing,Public Aircraft,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+498,Landing,Public Aircraft,Visual (VMC),Public Use,Not reported,General / other
+499,Landing,Public Aircraft - Federal,Visual (VMC),Not reported,Not reported,General / other
+500,Landing,Public Aircraft - Local,Visual (VMC),Not reported,Not reported,General / other
+501,Landing,Public Aircraft - State,Visual (VMC),Not reported,Not reported,General / other
+502,Landing,Public Aircraft - State,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+503,Landing,Skydiving,Visual (VMC),Not reported,Not reported,General / other
+504,Landing,Skydiving,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+505,Landing,Unknown,Instrument (IMC),Not reported,Non-scheduled,General / other
+506,Landing,Unknown,Instrument (IMC),Not reported,Not reported,General / other
+507,Landing,Unknown,Instrument (IMC),Not reported,Scheduled,Commercial
+508,Landing,Unknown,Instrument (IMC),Part 121: Air Carrier,Scheduled,Commercial
+509,Landing,Unknown,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+510,Landing,Unknown,Instrument (IMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+511,Landing,Unknown,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+512,Landing,Unknown,Not reported,Not reported,Not reported,General / other
+513,Landing,Unknown,Unknown,Not reported,Non-scheduled,General / other
+514,Landing,Unknown,Unknown,Not reported,Not reported,General / other
+515,Landing,Unknown,Unknown,Not reported,Scheduled,Commercial
+516,Landing,Unknown,Unknown,Part 91: General Aviation,Not reported,General / other
+517,Landing,Unknown,Visual (VMC),Not reported,Non-scheduled,General / other
+518,Landing,Unknown,Visual (VMC),Not reported,Not reported,General / other
+519,Landing,Unknown,Visual (VMC),Not reported,Scheduled,Commercial
+520,Landing,Unknown,Visual (VMC),Not reported,Unknown,General / other
+521,Landing,Unknown,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+522,Landing,Unknown,Visual (VMC),Part 129: Foreign,Non-scheduled,Commercial
+523,Landing,Unknown,Visual (VMC),Part 133: Rotorcraft Ext. Load,Unknown,General / other
+524,Landing,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+525,Landing,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+526,Landing,Unknown,Visual (VMC),Part 137: Agricultural,Unknown,General / other
+527,Landing,Unknown,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+528,Landing,Unknown,Visual (VMC),Unknown,Non-scheduled,General / other
+529,Maneuvering,Aerial Application,Instrument (IMC),Not reported,Unknown,General / other
+530,Maneuvering,Aerial Application,Unknown,Not reported,Unknown,General / other
+531,Maneuvering,Aerial Application,Unknown,Part 137: Agricultural,Unknown,General / other
+532,Maneuvering,Aerial Application,Visual (VMC),Not reported,Not reported,General / other
+533,Maneuvering,Aerial Application,Visual (VMC),Not reported,Unknown,General / other
+534,Maneuvering,Aerial Application,Visual (VMC),Part 133: Rotorcraft Ext. Load,Not reported,General / other
+535,Maneuvering,Aerial Application,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+536,Maneuvering,Aerial Application,Visual (VMC),Part 137: Agricultural,Unknown,General / other
+537,Maneuvering,Aerial Application,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+538,Maneuvering,Aerial Application,Visual (VMC),Public Use,Not reported,General / other
+539,Maneuvering,Aerial Observation,Instrument (IMC),Not reported,Not reported,General / other
+540,Maneuvering,Aerial Observation,Unknown,Not reported,Not reported,General / other
+541,Maneuvering,Aerial Observation,Visual (VMC),Not reported,Not reported,General / other
+542,Maneuvering,Aerial Observation,Visual (VMC),Not reported,Unknown,General / other
+543,Maneuvering,Aerial Observation,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+544,Maneuvering,Aerial Observation,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+545,Maneuvering,Air Drop,Visual (VMC),Not reported,Not reported,General / other
+546,Maneuvering,Air Race/show,Visual (VMC),Not reported,Not reported,General / other
+547,Maneuvering,Air Race/show,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+548,Maneuvering,Banner Tow,Visual (VMC),Not reported,Not reported,General / other
+549,Maneuvering,Banner Tow,Visual (VMC),Part 91: General Aviation,Non-scheduled,General / other
+550,Maneuvering,Banner Tow,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+551,Maneuvering,Business,Instrument (IMC),Not reported,Not reported,General / other
+552,Maneuvering,Business,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+553,Maneuvering,Business,Unknown,Not reported,Not reported,General / other
+554,Maneuvering,Business,Visual (VMC),Not reported,Not reported,General / other
+555,Maneuvering,Business,Visual (VMC),Not reported,Unknown,General / other
+556,Maneuvering,Business,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+557,Maneuvering,Executive/corporate,Instrument (IMC),Not reported,Not reported,General / other
+558,Maneuvering,Executive/corporate,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+559,Maneuvering,Executive/corporate,Visual (VMC),Not reported,Not reported,General / other
+560,Maneuvering,Executive/corporate,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+561,Maneuvering,External Load,Visual (VMC),Not reported,Not reported,General / other
+562,Maneuvering,External Load,Visual (VMC),Part 133: Rotorcraft Ext. Load,Not reported,General / other
+563,Maneuvering,External Load,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+564,Maneuvering,External Load,Visual (VMC),Public Use,Not reported,General / other
+565,Maneuvering,Ferry,Instrument (IMC),Not reported,Not reported,General / other
+566,Maneuvering,Ferry,Visual (VMC),Not reported,Not reported,General / other
+567,Maneuvering,Ferry,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+568,Maneuvering,Firefighting,Visual (VMC),Not reported,Not reported,General / other
+569,Maneuvering,Firefighting,Visual (VMC),Public Use,Not reported,General / other
+570,Maneuvering,Flight Test,Visual (VMC),Not reported,Not reported,General / other
+571,Maneuvering,Flight Test,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+572,Maneuvering,Instructional,Instrument (IMC),Not reported,Not reported,General / other
+573,Maneuvering,Instructional,Instrument (IMC),Not reported,Unknown,General / other
+574,Maneuvering,Instructional,Unknown,Not reported,Not reported,General / other
+575,Maneuvering,Instructional,Visual (VMC),Not reported,Not reported,General / other
+576,Maneuvering,Instructional,Visual (VMC),Not reported,Unknown,General / other
+577,Maneuvering,Instructional,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+578,Maneuvering,Not reported,Instrument (IMC),Not reported,Non-scheduled,General / other
+579,Maneuvering,Not reported,Instrument (IMC),Not reported,Scheduled,Commercial
+580,Maneuvering,Not reported,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+581,Maneuvering,Not reported,Visual (VMC),Not reported,Non-scheduled,General / other
+582,Maneuvering,Not reported,Visual (VMC),Not reported,Not reported,General / other
+583,Maneuvering,Not reported,Visual (VMC),Not reported,Scheduled,Commercial
+584,Maneuvering,Not reported,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+585,Maneuvering,Not reported,Visual (VMC),Unknown,Non-scheduled,General / other
+586,Maneuvering,Other Work Use,Instrument (IMC),Not reported,Not reported,General / other
+587,Maneuvering,Other Work Use,Instrument (IMC),Not reported,Unknown,General / other
+588,Maneuvering,Other Work Use,Not reported,Not reported,Not reported,General / other
+589,Maneuvering,Other Work Use,Unknown,Not reported,Not reported,General / other
+590,Maneuvering,Other Work Use,Unknown,Not reported,Unknown,General / other
+591,Maneuvering,Other Work Use,Unknown,Part 133: Rotorcraft Ext. Load,Unknown,General / other
+592,Maneuvering,Other Work Use,Visual (VMC),Not reported,Non-scheduled,General / other
+593,Maneuvering,Other Work Use,Visual (VMC),Not reported,Not reported,General / other
+594,Maneuvering,Other Work Use,Visual (VMC),Not reported,Unknown,General / other
+595,Maneuvering,Other Work Use,Visual (VMC),Part 133: Rotorcraft Ext. Load,Not reported,General / other
+596,Maneuvering,Other Work Use,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+597,Maneuvering,Personal,Instrument (IMC),Not reported,Not reported,General / other
+598,Maneuvering,Personal,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+599,Maneuvering,Personal,Not reported,Not reported,Not reported,General / other
+600,Maneuvering,Personal,Unknown,Not reported,Not reported,General / other
+601,Maneuvering,Personal,Unknown,Part 91: General Aviation,Not reported,General / other
+602,Maneuvering,Personal,Visual (VMC),Not reported,Not reported,General / other
+603,Maneuvering,Personal,Visual (VMC),Not reported,Unknown,General / other
+604,Maneuvering,Personal,Visual (VMC),Part 91: General Aviation,Non-scheduled,General / other
+605,Maneuvering,Personal,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+606,Maneuvering,Positioning,Instrument (IMC),Not reported,Not reported,General / other
+607,Maneuvering,Positioning,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+608,Maneuvering,Positioning,Visual (VMC),Not reported,Not reported,General / other
+609,Maneuvering,Positioning,Visual (VMC),Not reported,Unknown,General / other
+610,Maneuvering,Positioning,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+611,Maneuvering,Public Aircraft,Instrument (IMC),Not reported,Not reported,General / other
+612,Maneuvering,Public Aircraft,Not reported,Not reported,Not reported,General / other
+613,Maneuvering,Public Aircraft,Unknown,Not reported,Unknown,General / other
+614,Maneuvering,Public Aircraft,Visual (VMC),Not reported,Not reported,General / other
+615,Maneuvering,Public Aircraft,Visual (VMC),Not reported,Unknown,General / other
+616,Maneuvering,Public Aircraft,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+617,Maneuvering,Public Aircraft,Visual (VMC),Public Use,Not reported,General / other
+618,Maneuvering,Public Aircraft - Federal,Instrument (IMC),Public Use,Not reported,General / other
+619,Maneuvering,Public Aircraft - Federal,Visual (VMC),Not reported,Not reported,General / other
+620,Maneuvering,Public Aircraft - Federal,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+621,Maneuvering,Public Aircraft - Federal,Visual (VMC),Public Use,Not reported,General / other
+622,Maneuvering,Public Aircraft - Local,Visual (VMC),Not reported,Not reported,General / other
+623,Maneuvering,Public Aircraft - Local,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+624,Maneuvering,Public Aircraft - Local,Visual (VMC),Public Use,Not reported,General / other
+625,Maneuvering,Public Aircraft - State,Visual (VMC),Not reported,Not reported,General / other
+626,Maneuvering,Public Aircraft - State,Visual (VMC),Public Use,Not reported,General / other
+627,Maneuvering,Skydiving,Visual (VMC),Not reported,Not reported,General / other
+628,Maneuvering,Skydiving,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+629,Maneuvering,Unknown,Instrument (IMC),Non-U.S. Non-Commercial,Unknown,Commercial
+630,Maneuvering,Unknown,Instrument (IMC),Not reported,Non-scheduled,General / other
+631,Maneuvering,Unknown,Instrument (IMC),Not reported,Not reported,General / other
+632,Maneuvering,Unknown,Instrument (IMC),Not reported,Scheduled,Commercial
+633,Maneuvering,Unknown,Not reported,Not reported,Not reported,General / other
+634,Maneuvering,Unknown,Unknown,Not reported,Non-scheduled,General / other
+635,Maneuvering,Unknown,Unknown,Not reported,Not reported,General / other
+636,Maneuvering,Unknown,Unknown,Not reported,Scheduled,Commercial
+637,Maneuvering,Unknown,Unknown,Part 135: Air Taxi & Commuter,Scheduled,Commercial
+638,Maneuvering,Unknown,Unknown,Part 137: Agricultural,Unknown,General / other
+639,Maneuvering,Unknown,Unknown,Part 91: General Aviation,Not reported,General / other
+640,Maneuvering,Unknown,Visual (VMC),Not reported,Non-scheduled,General / other
+641,Maneuvering,Unknown,Visual (VMC),Not reported,Not reported,General / other
+642,Maneuvering,Unknown,Visual (VMC),Not reported,Scheduled,Commercial
+643,Maneuvering,Unknown,Visual (VMC),Not reported,Unknown,General / other
+644,Maneuvering,Unknown,Visual (VMC),Part 133: Rotorcraft Ext. Load,Non-scheduled,General / other
+645,Maneuvering,Unknown,Visual (VMC),Part 133: Rotorcraft Ext. Load,Unknown,General / other
+646,Maneuvering,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+647,Maneuvering,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+648,Maneuvering,Unknown,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+649,Maneuvering,Unknown,Visual (VMC),Part 137: Agricultural,Unknown,General / other
+650,Maneuvering,Unknown,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+651,Not reported,ASHO,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+652,Not reported,Aerial Application,Instrument (IMC),Not reported,Not reported,General / other
+653,Not reported,Aerial Application,Instrument (IMC),Part 137: Agricultural,Not reported,General / other
+654,Not reported,Aerial Application,Not reported,Non-U.S. Commercial,Non-scheduled,Commercial
+655,Not reported,Aerial Application,Not reported,Non-U.S. Commercial,Not reported,Commercial
+656,Not reported,Aerial Application,Not reported,Non-U.S. Non-Commercial,Non-scheduled,Commercial
+657,Not reported,Aerial Application,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+658,Not reported,Aerial Application,Not reported,Not reported,Not reported,General / other
+659,Not reported,Aerial Application,Not reported,Part 137: Agricultural,Non-scheduled,General / other
+660,Not reported,Aerial Application,Not reported,Part 137: Agricultural,Not reported,General / other
+661,Not reported,Aerial Application,Unknown,Non-U.S. Non-Commercial,Not reported,Commercial
+662,Not reported,Aerial Application,Unknown,Not reported,Unknown,General / other
+663,Not reported,Aerial Application,Visual (VMC),Non-U.S. Non-Commercial,Non-scheduled,Commercial
+664,Not reported,Aerial Application,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+665,Not reported,Aerial Application,Visual (VMC),Not reported,Not reported,General / other
+666,Not reported,Aerial Application,Visual (VMC),Not reported,Unknown,General / other
+667,Not reported,Aerial Application,Visual (VMC),Part 137: Agricultural,Non-scheduled,General / other
+668,Not reported,Aerial Application,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+669,Not reported,Aerial Application,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+670,Not reported,Aerial Application,Visual (VMC),Public Use,Not reported,General / other
+671,Not reported,Aerial Observation,Instrument (IMC),Non-U.S. Non-Commercial,Not reported,Commercial
+672,Not reported,Aerial Observation,Instrument (IMC),Not reported,Not reported,General / other
+673,Not reported,Aerial Observation,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+674,Not reported,Aerial Observation,Not reported,Non-U.S. Commercial,Non-scheduled,Commercial
+675,Not reported,Aerial Observation,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+676,Not reported,Aerial Observation,Not reported,Not reported,Not reported,General / other
+677,Not reported,Aerial Observation,Not reported,Part 91: General Aviation,Not reported,General / other
+678,Not reported,Aerial Observation,Unknown,Non-U.S. Non-Commercial,Not reported,Commercial
+679,Not reported,Aerial Observation,Unknown,Non-U.S. Non-Commercial,Unknown,Commercial
+680,Not reported,Aerial Observation,Visual (VMC),Non-U.S. Non-Commercial,Non-scheduled,Commercial
+681,Not reported,Aerial Observation,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+682,Not reported,Aerial Observation,Visual (VMC),Not reported,Not reported,General / other
+683,Not reported,Aerial Observation,Visual (VMC),Not reported,Unknown,General / other
+684,Not reported,Aerial Observation,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+685,Not reported,Aerial Observation,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+686,Not reported,Aerial Observation,Visual (VMC),Part 91: General Aviation,Non-scheduled,General / other
+687,Not reported,Aerial Observation,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+688,Not reported,Aerial Observation,Visual (VMC),Public Use,Not reported,General / other
+689,Not reported,Air Drop,Unknown,Non-U.S. Non-Commercial,Not reported,Commercial
+690,Not reported,Air Drop,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+691,Not reported,Air Drop,Visual (VMC),Not reported,Not reported,General / other
+692,Not reported,Air Drop,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+693,Not reported,Air Race show,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+694,Not reported,Air Race show,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+695,Not reported,Air Race show,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+696,Not reported,Air Race show,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+697,Not reported,Air Race/show,Visual (VMC),Not reported,Not reported,General / other
+698,Not reported,Banner Tow,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+699,Not reported,Business,Instrument (IMC),Non-U.S. Non-Commercial,Not reported,Commercial
+700,Not reported,Business,Instrument (IMC),Not reported,Not reported,General / other
+701,Not reported,Business,Instrument (IMC),Not reported,Unknown,General / other
+702,Not reported,Business,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+703,Not reported,Business,Instrument (IMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+704,Not reported,Business,Instrument (IMC),Part 91: General Aviation,Non-scheduled,General / other
+705,Not reported,Business,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+706,Not reported,Business,Not reported,Non-U.S. Commercial,Not reported,Commercial
+707,Not reported,Business,Not reported,Non-U.S. Commercial,Scheduled,Commercial
+708,Not reported,Business,Not reported,Non-U.S. Non-Commercial,Non-scheduled,Commercial
+709,Not reported,Business,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+710,Not reported,Business,Not reported,Not reported,Not reported,General / other
+711,Not reported,Business,Not reported,Part 121: Air Carrier,Scheduled,Commercial
+712,Not reported,Business,Not reported,Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+713,Not reported,Business,Not reported,Part 135: Air Taxi & Commuter,Not reported,Commercial
+714,Not reported,Business,Not reported,Part 91: General Aviation,Non-scheduled,General / other
+715,Not reported,Business,Not reported,Part 91: General Aviation,Not reported,General / other
+716,Not reported,Business,Unknown,Non-U.S. Commercial,Scheduled,Commercial
+717,Not reported,Business,Unknown,Non-U.S. Non-Commercial,Not reported,Commercial
+718,Not reported,Business,Unknown,Non-U.S. Non-Commercial,Unknown,Commercial
+719,Not reported,Business,Unknown,Not reported,Not reported,General / other
+720,Not reported,Business,Unknown,Not reported,Unknown,General / other
+721,Not reported,Business,Unknown,Part 91: General Aviation,Not reported,General / other
+722,Not reported,Business,Visual (VMC),Non-U.S. Commercial,Non-scheduled,Commercial
+723,Not reported,Business,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+724,Not reported,Business,Visual (VMC),Non-U.S. Non-Commercial,Unknown,Commercial
+725,Not reported,Business,Visual (VMC),Not reported,Non-scheduled,General / other
+726,Not reported,Business,Visual (VMC),Not reported,Not reported,General / other
+727,Not reported,Business,Visual (VMC),Not reported,Unknown,General / other
+728,Not reported,Business,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+729,Not reported,Business,Visual (VMC),Part 133: Rotorcraft Ext. Load,Not reported,General / other
+730,Not reported,Business,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+731,Not reported,Business,Visual (VMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+732,Not reported,Business,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+733,Not reported,Business,Visual (VMC),Part 91: General Aviation,Non-scheduled,General / other
+734,Not reported,Business,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+735,Not reported,Business,Visual (VMC),Part 91: General Aviation,Scheduled,Commercial
+736,Not reported,Executive/corporate,Instrument (IMC),Non-U.S. Non-Commercial,Not reported,Commercial
+737,Not reported,Executive/corporate,Instrument (IMC),Not reported,Not reported,General / other
+738,Not reported,Executive/corporate,Instrument (IMC),Not reported,Unknown,General / other
+739,Not reported,Executive/corporate,Instrument (IMC),Part 91 Subpart K: Fractional,Non-scheduled,General / other
+740,Not reported,Executive/corporate,Instrument (IMC),Part 91: General Aviation,Non-scheduled,General / other
+741,Not reported,Executive/corporate,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+742,Not reported,Executive/corporate,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+743,Not reported,Executive/corporate,Not reported,Not reported,Not reported,General / other
+744,Not reported,Executive/corporate,Not reported,Part 91: General Aviation,Not reported,General / other
+745,Not reported,Executive/corporate,Unknown,Non-U.S. Non-Commercial,Not reported,Commercial
+746,Not reported,Executive/corporate,Unknown,Not reported,Not reported,General / other
+747,Not reported,Executive/corporate,Unknown,Not reported,Unknown,General / other
+748,Not reported,Executive/corporate,Visual (VMC),Non-U.S. Non-Commercial,Non-scheduled,Commercial
+749,Not reported,Executive/corporate,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+750,Not reported,Executive/corporate,Visual (VMC),Not reported,Not reported,General / other
+751,Not reported,Executive/corporate,Visual (VMC),Not reported,Unknown,General / other
+752,Not reported,Executive/corporate,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+753,Not reported,Executive/corporate,Visual (VMC),Part 91 Subpart K: Fractional,Not reported,General / other
+754,Not reported,Executive/corporate,Visual (VMC),Part 91: General Aviation,Non-scheduled,General / other
+755,Not reported,Executive/corporate,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+756,Not reported,Executive/corporate,Visual (VMC),Part 91: General Aviation,Scheduled,Commercial
+757,Not reported,External Load,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+758,Not reported,External Load,Not reported,Not reported,Non-scheduled,General / other
+759,Not reported,External Load,Not reported,Part 133: Rotorcraft Ext. Load,Not reported,General / other
+760,Not reported,External Load,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+761,Not reported,External Load,Visual (VMC),Not reported,Not reported,General / other
+762,Not reported,External Load,Visual (VMC),Part 133: Rotorcraft Ext. Load,Non-scheduled,General / other
+763,Not reported,External Load,Visual (VMC),Part 133: Rotorcraft Ext. Load,Not reported,General / other
+764,Not reported,External Load,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+765,Not reported,External Load,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+766,Not reported,External Load,Visual (VMC),Public Use,Not reported,General / other
+767,Not reported,Ferry,Instrument (IMC),Non-U.S. Non-Commercial,Not reported,Commercial
+768,Not reported,Ferry,Instrument (IMC),Not reported,Not reported,General / other
+769,Not reported,Ferry,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+770,Not reported,Ferry,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+771,Not reported,Ferry,Not reported,Not reported,Not reported,General / other
+772,Not reported,Ferry,Not reported,Part 91: General Aviation,Not reported,General / other
+773,Not reported,Ferry,Unknown,Not reported,Not reported,General / other
+774,Not reported,Ferry,Unknown,Not reported,Unknown,General / other
+775,Not reported,Ferry,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+776,Not reported,Ferry,Visual (VMC),Not reported,Not reported,General / other
+777,Not reported,Ferry,Visual (VMC),Not reported,Unknown,General / other
+778,Not reported,Ferry,Visual (VMC),Part 91: General Aviation,Non-scheduled,General / other
+779,Not reported,Ferry,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+780,Not reported,Ferry,Visual (VMC),Public Use,Not reported,General / other
+781,Not reported,Firefighting,Instrument (IMC),Not reported,Not reported,General / other
+782,Not reported,Firefighting,Instrument (IMC),Public Use,Not reported,General / other
+783,Not reported,Firefighting,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+784,Not reported,Firefighting,Not reported,Part 137: Agricultural,Not reported,General / other
+785,Not reported,Firefighting,Not reported,Public Use,Not reported,General / other
+786,Not reported,Firefighting,Not reported,Unknown,Not reported,General / other
+787,Not reported,Firefighting,Unknown,Non-U.S. Non-Commercial,Not reported,Commercial
+788,Not reported,Firefighting,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+789,Not reported,Firefighting,Visual (VMC),Not reported,Not reported,General / other
+790,Not reported,Firefighting,Visual (VMC),Part 133: Rotorcraft Ext. Load,Non-scheduled,General / other
+791,Not reported,Firefighting,Visual (VMC),Part 133: Rotorcraft Ext. Load,Not reported,General / other
+792,Not reported,Firefighting,Visual (VMC),Part 133: Rotorcraft Ext. Load,Scheduled,Commercial
+793,Not reported,Firefighting,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+794,Not reported,Firefighting,Visual (VMC),Part 91: General Aviation,Non-scheduled,General / other
+795,Not reported,Firefighting,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+796,Not reported,Firefighting,Visual (VMC),Public Use,Non-scheduled,General / other
+797,Not reported,Firefighting,Visual (VMC),Public Use,Not reported,General / other
+798,Not reported,Flight Test,Not reported,Non-U.S. Non-Commercial,Non-scheduled,Commercial
+799,Not reported,Flight Test,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+800,Not reported,Flight Test,Not reported,Not reported,Not reported,General / other
+801,Not reported,Flight Test,Not reported,Part 91: General Aviation,Not reported,General / other
+802,Not reported,Flight Test,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+803,Not reported,Flight Test,Visual (VMC),Part 91: General Aviation,Non-scheduled,General / other
+804,Not reported,Flight Test,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+805,Not reported,Glider Tow,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+806,Not reported,Glider Tow,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+807,Not reported,Instructional,Instrument (IMC),Non-U.S. Non-Commercial,Not reported,Commercial
+808,Not reported,Instructional,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+809,Not reported,Instructional,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+810,Not reported,Instructional,Not reported,Not reported,Not reported,General / other
+811,Not reported,Instructional,Not reported,Part 91: General Aviation,Non-scheduled,General / other
+812,Not reported,Instructional,Not reported,Part 91: General Aviation,Not reported,General / other
+813,Not reported,Instructional,Unknown,Non-U.S. Commercial,Not reported,Commercial
+814,Not reported,Instructional,Unknown,Non-U.S. Non-Commercial,Not reported,Commercial
+815,Not reported,Instructional,Unknown,Non-U.S. Non-Commercial,Unknown,Commercial
+816,Not reported,Instructional,Unknown,Not reported,Unknown,General / other
+817,Not reported,Instructional,Unknown,Part 91: General Aviation,Not reported,General / other
+818,Not reported,Instructional,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+819,Not reported,Instructional,Visual (VMC),Not reported,Not reported,General / other
+820,Not reported,Instructional,Visual (VMC),Not reported,Unknown,General / other
+821,Not reported,Instructional,Visual (VMC),Part 91: General Aviation,Non-scheduled,General / other
+822,Not reported,Instructional,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+823,Not reported,Instructional,Visual (VMC),Public Use,Not reported,General / other
+824,Not reported,Not reported,Instrument (IMC),Non-U.S. Commercial,Non-scheduled,Commercial
+825,Not reported,Not reported,Instrument (IMC),Non-U.S. Commercial,Not reported,Commercial
+826,Not reported,Not reported,Instrument (IMC),Non-U.S. Commercial,Scheduled,Commercial
+827,Not reported,Not reported,Instrument (IMC),Not reported,Non-scheduled,General / other
+828,Not reported,Not reported,Instrument (IMC),Not reported,Not reported,General / other
+829,Not reported,Not reported,Instrument (IMC),Not reported,Scheduled,Commercial
+830,Not reported,Not reported,Instrument (IMC),Part 121: Air Carrier,Non-scheduled,Commercial
+831,Not reported,Not reported,Instrument (IMC),Part 121: Air Carrier,Scheduled,Commercial
+832,Not reported,Not reported,Instrument (IMC),Part 129: Foreign,Non-scheduled,Commercial
+833,Not reported,Not reported,Instrument (IMC),Part 129: Foreign,Not reported,Commercial
+834,Not reported,Not reported,Instrument (IMC),Part 129: Foreign,Scheduled,Commercial
+835,Not reported,Not reported,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+836,Not reported,Not reported,Instrument (IMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+837,Not reported,Not reported,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+838,Not reported,Not reported,Instrument (IMC),Unknown,Non-scheduled,General / other
+839,Not reported,Not reported,Instrument (IMC),Unknown,Not reported,General / other
+840,Not reported,Not reported,Not reported,Armed Forces,Non-scheduled,General / other
+841,Not reported,Not reported,Not reported,Armed Forces,Not reported,General / other
+842,Not reported,Not reported,Not reported,Non-U.S. Commercial,Non-scheduled,Commercial
+843,Not reported,Not reported,Not reported,Non-U.S. Commercial,Not reported,Commercial
+844,Not reported,Not reported,Not reported,Non-U.S. Commercial,Scheduled,Commercial
+845,Not reported,Not reported,Not reported,Non-U.S. Non-Commercial,Non-scheduled,Commercial
+846,Not reported,Not reported,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+847,Not reported,Not reported,Not reported,Not reported,Non-scheduled,General / other
+848,Not reported,Not reported,Not reported,Not reported,Not reported,General / other
+849,Not reported,Not reported,Not reported,Not reported,Scheduled,Commercial
+850,Not reported,Not reported,Not reported,Part 107: Small UAS,Not reported,General / other
+851,Not reported,Not reported,Not reported,Part 121: Air Carrier,Non-scheduled,Commercial
+852,Not reported,Not reported,Not reported,Part 121: Air Carrier,Not reported,Commercial
+853,Not reported,Not reported,Not reported,Part 121: Air Carrier,Scheduled,Commercial
+854,Not reported,Not reported,Not reported,Part 125: 20+ Pax / 6000+ lbs,Non-scheduled,General / other
+855,Not reported,Not reported,Not reported,Part 129: Foreign,Non-scheduled,Commercial
+856,Not reported,Not reported,Not reported,Part 129: Foreign,Not reported,Commercial
+857,Not reported,Not reported,Not reported,Part 129: Foreign,Scheduled,Commercial
+858,Not reported,Not reported,Not reported,Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+859,Not reported,Not reported,Not reported,Part 135: Air Taxi & Commuter,Not reported,Commercial
+860,Not reported,Not reported,Not reported,Part 135: Air Taxi & Commuter,Scheduled,Commercial
+861,Not reported,Not reported,Not reported,Part 137: Agricultural,Not reported,General / other
+862,Not reported,Not reported,Not reported,Part 91: General Aviation,Not reported,General / other
+863,Not reported,Not reported,Not reported,Public Use,Not reported,General / other
+864,Not reported,Not reported,Not reported,Unknown,Non-scheduled,General / other
+865,Not reported,Not reported,Not reported,Unknown,Not reported,General / other
+866,Not reported,Not reported,Not reported,Unknown,Scheduled,Commercial
+867,Not reported,Not reported,Unknown,Non-U.S. Commercial,Non-scheduled,Commercial
+868,Not reported,Not reported,Unknown,Non-U.S. Commercial,Not reported,Commercial
+869,Not reported,Not reported,Unknown,Non-U.S. Commercial,Scheduled,Commercial
+870,Not reported,Not reported,Unknown,Non-U.S. Non-Commercial,Not reported,Commercial
+871,Not reported,Not reported,Unknown,Not reported,Non-scheduled,General / other
+872,Not reported,Not reported,Unknown,Not reported,Not reported,General / other
+873,Not reported,Not reported,Unknown,Not reported,Scheduled,Commercial
+874,Not reported,Not reported,Unknown,Part 121: Air Carrier,Non-scheduled,Commercial
+875,Not reported,Not reported,Unknown,Part 121: Air Carrier,Scheduled,Commercial
+876,Not reported,Not reported,Unknown,Part 129: Foreign,Non-scheduled,Commercial
+877,Not reported,Not reported,Unknown,Part 129: Foreign,Scheduled,Commercial
+878,Not reported,Not reported,Unknown,Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+879,Not reported,Not reported,Unknown,Part 135: Air Taxi & Commuter,Scheduled,Commercial
+880,Not reported,Not reported,Unknown,Unknown,Not reported,General / other
+881,Not reported,Not reported,Visual (VMC),Armed Forces,Not reported,General / other
+882,Not reported,Not reported,Visual (VMC),Non-U.S. Commercial,Non-scheduled,Commercial
+883,Not reported,Not reported,Visual (VMC),Non-U.S. Commercial,Not reported,Commercial
+884,Not reported,Not reported,Visual (VMC),Non-U.S. Commercial,Scheduled,Commercial
+885,Not reported,Not reported,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+886,Not reported,Not reported,Visual (VMC),Not reported,Non-scheduled,General / other
+887,Not reported,Not reported,Visual (VMC),Not reported,Not reported,General / other
+888,Not reported,Not reported,Visual (VMC),Not reported,Scheduled,Commercial
+889,Not reported,Not reported,Visual (VMC),Part 107: Small UAS,Not reported,General / other
+890,Not reported,Not reported,Visual (VMC),Part 107: Small UAS,Scheduled,Commercial
+891,Not reported,Not reported,Visual (VMC),Part 121: Air Carrier,Non-scheduled,Commercial
+892,Not reported,Not reported,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+893,Not reported,Not reported,Visual (VMC),Part 125: 20+ Pax / 6000+ lbs,Non-scheduled,General / other
+894,Not reported,Not reported,Visual (VMC),Part 125: 20+ Pax / 6000+ lbs,Scheduled,Commercial
+895,Not reported,Not reported,Visual (VMC),Part 129: Foreign,Non-scheduled,Commercial
+896,Not reported,Not reported,Visual (VMC),Part 129: Foreign,Not reported,Commercial
+897,Not reported,Not reported,Visual (VMC),Part 129: Foreign,Scheduled,Commercial
+898,Not reported,Not reported,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+899,Not reported,Not reported,Visual (VMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+900,Not reported,Not reported,Visual (VMC),Part 137: Agricultural,Non-scheduled,General / other
+901,Not reported,Not reported,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+902,Not reported,Not reported,Visual (VMC),Part 437: Commercial Space Flight,Non-scheduled,Commercial
+903,Not reported,Not reported,Visual (VMC),Part 91 Subpart K: Fractional,Non-scheduled,General / other
+904,Not reported,Not reported,Visual (VMC),Part 91 Subpart K: Fractional,Not reported,General / other
+905,Not reported,Not reported,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+906,Not reported,Not reported,Visual (VMC),Public Use,Non-scheduled,General / other
+907,Not reported,Not reported,Visual (VMC),Public Use,Not reported,General / other
+908,Not reported,Not reported,Visual (VMC),Unknown,Non-scheduled,General / other
+909,Not reported,Not reported,Visual (VMC),Unknown,Not reported,General / other
+910,Not reported,Not reported,Visual (VMC),Unknown,Scheduled,Commercial
+911,Not reported,Other Work Use,Instrument (IMC),Non-U.S. Non-Commercial,Not reported,Commercial
+912,Not reported,Other Work Use,Instrument (IMC),Not reported,Not reported,General / other
+913,Not reported,Other Work Use,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+914,Not reported,Other Work Use,Instrument (IMC),Part 91: General Aviation,Non-scheduled,General / other
+915,Not reported,Other Work Use,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+916,Not reported,Other Work Use,Not reported,Non-U.S. Commercial,Not reported,Commercial
+917,Not reported,Other Work Use,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+918,Not reported,Other Work Use,Not reported,Not reported,Not reported,General / other
+919,Not reported,Other Work Use,Not reported,Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+920,Not reported,Other Work Use,Not reported,Part 91: General Aviation,Not reported,General / other
+921,Not reported,Other Work Use,Unknown,Non-U.S. Commercial,Unknown,Commercial
+922,Not reported,Other Work Use,Unknown,Not reported,Not reported,General / other
+923,Not reported,Other Work Use,Unknown,Not reported,Unknown,General / other
+924,Not reported,Other Work Use,Unknown,Part 91: General Aviation,Not reported,General / other
+925,Not reported,Other Work Use,Visual (VMC),Non-U.S. Commercial,Non-scheduled,Commercial
+926,Not reported,Other Work Use,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+927,Not reported,Other Work Use,Visual (VMC),Not reported,Not reported,General / other
+928,Not reported,Other Work Use,Visual (VMC),Not reported,Unknown,General / other
+929,Not reported,Other Work Use,Visual (VMC),Part 107: Small UAS,Not reported,General / other
+930,Not reported,Other Work Use,Visual (VMC),Part 133: Rotorcraft Ext. Load,Not reported,General / other
+931,Not reported,Other Work Use,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+932,Not reported,Other Work Use,Visual (VMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+933,Not reported,Other Work Use,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+934,Not reported,Other Work Use,Visual (VMC),Part 91: General Aviation,Non-scheduled,General / other
+935,Not reported,Other Work Use,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+936,Not reported,Other Work Use,Visual (VMC),Public Use,Not reported,General / other
+937,Not reported,PUBL,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+938,Not reported,PUBS,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+939,Not reported,PUBS,Visual (VMC),Public Use,Not reported,General / other
+940,Not reported,Personal,Instrument (IMC),Non-U.S. Non-Commercial,Not reported,Commercial
+941,Not reported,Personal,Instrument (IMC),Non-U.S. Non-Commercial,Unknown,Commercial
+942,Not reported,Personal,Instrument (IMC),Not reported,Not reported,General / other
+943,Not reported,Personal,Instrument (IMC),Not reported,Unknown,General / other
+944,Not reported,Personal,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+945,Not reported,Personal,Instrument (IMC),Part 91: General Aviation,Non-scheduled,General / other
+946,Not reported,Personal,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+947,Not reported,Personal,Not reported,Non-U.S. Non-Commercial,Non-scheduled,Commercial
+948,Not reported,Personal,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+949,Not reported,Personal,Not reported,Not reported,Not reported,General / other
+950,Not reported,Personal,Not reported,Not reported,Unknown,General / other
+951,Not reported,Personal,Not reported,Part 91 Subpart K: Fractional,Non-scheduled,General / other
+952,Not reported,Personal,Not reported,Part 91 Subpart K: Fractional,Not reported,General / other
+953,Not reported,Personal,Not reported,Part 91: General Aviation,Non-scheduled,General / other
+954,Not reported,Personal,Not reported,Part 91: General Aviation,Not reported,General / other
+955,Not reported,Personal,Not reported,Unknown,Not reported,General / other
+956,Not reported,Personal,Unknown,Non-U.S. Non-Commercial,Not reported,Commercial
+957,Not reported,Personal,Unknown,Not reported,Not reported,General / other
+958,Not reported,Personal,Unknown,Not reported,Unknown,General / other
+959,Not reported,Personal,Unknown,Part 91: General Aviation,Non-scheduled,General / other
+960,Not reported,Personal,Unknown,Part 91: General Aviation,Not reported,General / other
+961,Not reported,Personal,Visual (VMC),Non-U.S. Non-Commercial,Non-scheduled,Commercial
+962,Not reported,Personal,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+963,Not reported,Personal,Visual (VMC),Not reported,Not reported,General / other
+964,Not reported,Personal,Visual (VMC),Not reported,Unknown,General / other
+965,Not reported,Personal,Visual (VMC),Part 103: Ultralight,Not reported,General / other
+966,Not reported,Personal,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+967,Not reported,Personal,Visual (VMC),Part 91 Subpart K: Fractional,Non-scheduled,General / other
+968,Not reported,Personal,Visual (VMC),Part 91 Subpart K: Fractional,Not reported,General / other
+969,Not reported,Personal,Visual (VMC),Part 91: General Aviation,Non-scheduled,General / other
+970,Not reported,Personal,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+971,Not reported,Personal,Visual (VMC),Part 91: General Aviation,Scheduled,Commercial
+972,Not reported,Personal,Visual (VMC),Public Use,Not reported,General / other
+973,Not reported,Personal,Visual (VMC),Unknown,Non-scheduled,General / other
+974,Not reported,Positioning,Instrument (IMC),Non-U.S. Non-Commercial,Not reported,Commercial
+975,Not reported,Positioning,Instrument (IMC),Not reported,Not reported,General / other
+976,Not reported,Positioning,Instrument (IMC),Not reported,Unknown,General / other
+977,Not reported,Positioning,Instrument (IMC),Part 91: General Aviation,Non-scheduled,General / other
+978,Not reported,Positioning,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+979,Not reported,Positioning,Instrument (IMC),Public Use,Not reported,General / other
+980,Not reported,Positioning,Not reported,Non-U.S. Commercial,Non-scheduled,Commercial
+981,Not reported,Positioning,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+982,Not reported,Positioning,Not reported,Not reported,Not reported,General / other
+983,Not reported,Positioning,Not reported,Part 121: Air Carrier,Non-scheduled,Commercial
+984,Not reported,Positioning,Not reported,Part 91: General Aviation,Non-scheduled,General / other
+985,Not reported,Positioning,Not reported,Part 91: General Aviation,Not reported,General / other
+986,Not reported,Positioning,Unknown,Not reported,Not reported,General / other
+987,Not reported,Positioning,Unknown,Part 91: General Aviation,Not reported,General / other
+988,Not reported,Positioning,Visual (VMC),Non-U.S. Commercial,Non-scheduled,Commercial
+989,Not reported,Positioning,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+990,Not reported,Positioning,Visual (VMC),Non-U.S. Non-Commercial,Unknown,Commercial
+991,Not reported,Positioning,Visual (VMC),Not reported,Not reported,General / other
+992,Not reported,Positioning,Visual (VMC),Not reported,Unknown,General / other
+993,Not reported,Positioning,Visual (VMC),Part 121: Air Carrier,Non-scheduled,Commercial
+994,Not reported,Positioning,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+995,Not reported,Positioning,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+996,Not reported,Positioning,Visual (VMC),Part 91: General Aviation,Non-scheduled,General / other
+997,Not reported,Positioning,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+998,Not reported,Positioning,Visual (VMC),Part 91: General Aviation,Scheduled,Commercial
+999,Not reported,Positioning,Visual (VMC),Public Use,Not reported,General / other
+1000,Not reported,Public Aircraft,Instrument (IMC),Not reported,Not reported,General / other
+1001,Not reported,Public Aircraft,Instrument (IMC),Not reported,Unknown,General / other
+1002,Not reported,Public Aircraft,Instrument (IMC),Public Use,Not reported,General / other
+1003,Not reported,Public Aircraft,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+1004,Not reported,Public Aircraft,Not reported,Public Use,Not reported,General / other
+1005,Not reported,Public Aircraft,Unknown,Non-U.S. Non-Commercial,Unknown,Commercial
+1006,Not reported,Public Aircraft,Unknown,Not reported,Not reported,General / other
+1007,Not reported,Public Aircraft,Unknown,Not reported,Unknown,General / other
+1008,Not reported,Public Aircraft,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+1009,Not reported,Public Aircraft,Visual (VMC),Not reported,Not reported,General / other
+1010,Not reported,Public Aircraft,Visual (VMC),Not reported,Unknown,General / other
+1011,Not reported,Public Aircraft,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+1012,Not reported,Public Aircraft,Visual (VMC),Part 133: Rotorcraft Ext. Load,Not reported,General / other
+1013,Not reported,Public Aircraft,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1014,Not reported,Public Aircraft,Visual (VMC),Public Use,Non-scheduled,General / other
+1015,Not reported,Public Aircraft,Visual (VMC),Public Use,Not reported,General / other
+1016,Not reported,Public Aircraft - Federal,Instrument (IMC),Public Use,Not reported,General / other
+1017,Not reported,Public Aircraft - Federal,Unknown,Public Use,Not reported,General / other
+1018,Not reported,Public Aircraft - Federal,Visual (VMC),Armed Forces,Not reported,General / other
+1019,Not reported,Public Aircraft - Federal,Visual (VMC),Not reported,Not reported,General / other
+1020,Not reported,Public Aircraft - Federal,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1021,Not reported,Public Aircraft - Federal,Visual (VMC),Public Use,Non-scheduled,General / other
+1022,Not reported,Public Aircraft - Federal,Visual (VMC),Public Use,Not reported,General / other
+1023,Not reported,Public Aircraft - Local,Instrument (IMC),Public Use,Non-scheduled,General / other
+1024,Not reported,Public Aircraft - Local,Instrument (IMC),Public Use,Not reported,General / other
+1025,Not reported,Public Aircraft - Local,Not reported,Part 91: General Aviation,Not reported,General / other
+1026,Not reported,Public Aircraft - Local,Not reported,Public Use,Not reported,General / other
+1027,Not reported,Public Aircraft - Local,Visual (VMC),Part 133: Rotorcraft Ext. Load,Not reported,General / other
+1028,Not reported,Public Aircraft - Local,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1029,Not reported,Public Aircraft - Local,Visual (VMC),Public Use,Not reported,General / other
+1030,Not reported,Public Aircraft - State,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+1031,Not reported,Public Aircraft - State,Instrument (IMC),Public Use,Not reported,General / other
+1032,Not reported,Public Aircraft - State,Visual (VMC),Not reported,Not reported,General / other
+1033,Not reported,Public Aircraft - State,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1034,Not reported,Public Aircraft - State,Visual (VMC),Public Use,Not reported,General / other
+1035,Not reported,Skydiving,Instrument (IMC),Not reported,Not reported,General / other
+1036,Not reported,Skydiving,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+1037,Not reported,Skydiving,Not reported,Non-U.S. Commercial,Not reported,Commercial
+1038,Not reported,Skydiving,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+1039,Not reported,Skydiving,Not reported,Part 91: General Aviation,Not reported,General / other
+1040,Not reported,Skydiving,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+1041,Not reported,Skydiving,Visual (VMC),Not reported,Not reported,General / other
+1042,Not reported,Skydiving,Visual (VMC),Part 91: General Aviation,Non-scheduled,General / other
+1043,Not reported,Skydiving,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1044,Not reported,Unknown,Instrument (IMC),Non-U.S. Commercial,Scheduled,Commercial
+1045,Not reported,Unknown,Instrument (IMC),Non-U.S. Commercial,Unknown,Commercial
+1046,Not reported,Unknown,Instrument (IMC),Non-U.S. Non-Commercial,Non-scheduled,Commercial
+1047,Not reported,Unknown,Instrument (IMC),Non-U.S. Non-Commercial,Not reported,Commercial
+1048,Not reported,Unknown,Instrument (IMC),Non-U.S. Non-Commercial,Unknown,Commercial
+1049,Not reported,Unknown,Instrument (IMC),Not reported,Non-scheduled,General / other
+1050,Not reported,Unknown,Instrument (IMC),Not reported,Not reported,General / other
+1051,Not reported,Unknown,Instrument (IMC),Not reported,Scheduled,Commercial
+1052,Not reported,Unknown,Instrument (IMC),Not reported,Unknown,General / other
+1053,Not reported,Unknown,Instrument (IMC),Part 121: Air Carrier,Scheduled,Commercial
+1054,Not reported,Unknown,Instrument (IMC),Part 129: Foreign,Non-scheduled,Commercial
+1055,Not reported,Unknown,Instrument (IMC),Part 129: Foreign,Scheduled,Commercial
+1056,Not reported,Unknown,Instrument (IMC),Part 129: Foreign,Unknown,Commercial
+1057,Not reported,Unknown,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+1058,Not reported,Unknown,Not reported,Non-U.S. Commercial,Scheduled,Commercial
+1059,Not reported,Unknown,Not reported,Non-U.S. Non-Commercial,Non-scheduled,Commercial
+1060,Not reported,Unknown,Not reported,Non-U.S. Non-Commercial,Not reported,Commercial
+1061,Not reported,Unknown,Not reported,Not reported,Non-scheduled,General / other
+1062,Not reported,Unknown,Not reported,Not reported,Not reported,General / other
+1063,Not reported,Unknown,Not reported,Part 91: General Aviation,Not reported,General / other
+1064,Not reported,Unknown,Not reported,Unknown,Not reported,General / other
+1065,Not reported,Unknown,Unknown,Non-U.S. Commercial,Unknown,Commercial
+1066,Not reported,Unknown,Unknown,Non-U.S. Non-Commercial,Not reported,Commercial
+1067,Not reported,Unknown,Unknown,Non-U.S. Non-Commercial,Unknown,Commercial
+1068,Not reported,Unknown,Unknown,Not reported,Non-scheduled,General / other
+1069,Not reported,Unknown,Unknown,Not reported,Not reported,General / other
+1070,Not reported,Unknown,Unknown,Not reported,Scheduled,Commercial
+1071,Not reported,Unknown,Unknown,Not reported,Unknown,General / other
+1072,Not reported,Unknown,Unknown,Part 121: Air Carrier,Non-scheduled,Commercial
+1073,Not reported,Unknown,Unknown,Part 121: Air Carrier,Scheduled,Commercial
+1074,Not reported,Unknown,Unknown,Part 125: 20+ Pax / 6000+ lbs,Non-scheduled,General / other
+1075,Not reported,Unknown,Unknown,Part 129: Foreign,Non-scheduled,Commercial
+1076,Not reported,Unknown,Unknown,Part 129: Foreign,Scheduled,Commercial
+1077,Not reported,Unknown,Unknown,Part 129: Foreign,Unknown,Commercial
+1078,Not reported,Unknown,Unknown,Part 91: General Aviation,Not reported,General / other
+1079,Not reported,Unknown,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+1080,Not reported,Unknown,Visual (VMC),Not reported,Non-scheduled,General / other
+1081,Not reported,Unknown,Visual (VMC),Not reported,Not reported,General / other
+1082,Not reported,Unknown,Visual (VMC),Not reported,Scheduled,Commercial
+1083,Not reported,Unknown,Visual (VMC),Not reported,Unknown,General / other
+1084,Not reported,Unknown,Visual (VMC),Part 121: Air Carrier,Non-scheduled,Commercial
+1085,Not reported,Unknown,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+1086,Not reported,Unknown,Visual (VMC),Part 129: Foreign,Non-scheduled,Commercial
+1087,Not reported,Unknown,Visual (VMC),Part 129: Foreign,Scheduled,Commercial
+1088,Not reported,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+1089,Not reported,Unknown,Visual (VMC),Part 91: General Aviation,Non-scheduled,General / other
+1090,Not reported,Unknown,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1091,Not reported,Unknown,Visual (VMC),Public Use,Not reported,General / other
+1092,Not reported,Unknown,Visual (VMC),Unknown,Not reported,General / other
+1093,Not reported,Unknown,Visual (VMC),Unknown,Unknown,General / other
+1094,Other,Aerial Observation,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1095,Other,Business,Visual (VMC),Not reported,Not reported,General / other
+1096,Other,Flight Test,Visual (VMC),Not reported,Not reported,General / other
+1097,Other,Instructional,Visual (VMC),Not reported,Not reported,General / other
+1098,Other,Instructional,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1099,Other,Not reported,Instrument (IMC),Not reported,Non-scheduled,General / other
+1100,Other,Not reported,Visual (VMC),Not reported,Scheduled,Commercial
+1101,Other,Other Work Use,Visual (VMC),Not reported,Not reported,General / other
+1102,Other,Other Work Use,Visual (VMC),Not reported,Unknown,General / other
+1103,Other,Personal,Instrument (IMC),Not reported,Not reported,General / other
+1104,Other,Personal,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+1105,Other,Personal,Unknown,Not reported,Not reported,General / other
+1106,Other,Personal,Visual (VMC),Not reported,Not reported,General / other
+1107,Other,Personal,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1108,Other,Positioning,Visual (VMC),Not reported,Not reported,General / other
+1109,Other,Public Aircraft,Visual (VMC),Not reported,Not reported,General / other
+1110,Other,Public Aircraft,Visual (VMC),Not reported,Unknown,General / other
+1111,Other,Skydiving,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1112,Other,Unknown,Instrument (IMC),Not reported,Non-scheduled,General / other
+1113,Other,Unknown,Unknown,Part 91: General Aviation,Not reported,General / other
+1114,Other,Unknown,Visual (VMC),Not reported,Non-scheduled,General / other
+1115,Other,Unknown,Visual (VMC),Not reported,Not reported,General / other
+1116,Other,Unknown,Visual (VMC),Not reported,Scheduled,Commercial
+1117,Other,Unknown,Visual (VMC),Part 133: Rotorcraft Ext. Load,Unknown,General / other
+1118,Other,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+1119,Other,Unknown,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1120,Standing,Aerial Application,Instrument (IMC),Not reported,Unknown,General / other
+1121,Standing,Aerial Application,Visual (VMC),Not reported,Not reported,General / other
+1122,Standing,Aerial Application,Visual (VMC),Not reported,Unknown,General / other
+1123,Standing,Aerial Application,Visual (VMC),Part 137: Agricultural,Unknown,General / other
+1124,Standing,Aerial Observation,Visual (VMC),Not reported,Not reported,General / other
+1125,Standing,Banner Tow,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1126,Standing,Business,Unknown,Not reported,Not reported,General / other
+1127,Standing,Business,Visual (VMC),Not reported,Not reported,General / other
+1128,Standing,Business,Visual (VMC),Not reported,Unknown,General / other
+1129,Standing,Business,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1130,Standing,Executive/corporate,Visual (VMC),Not reported,Not reported,General / other
+1131,Standing,External Load,Visual (VMC),Not reported,Not reported,General / other
+1132,Standing,Ferry,Instrument (IMC),Not reported,Not reported,General / other
+1133,Standing,Ferry,Visual (VMC),Not reported,Not reported,General / other
+1134,Standing,Ferry,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1135,Standing,Flight Test,Visual (VMC),Not reported,Not reported,General / other
+1136,Standing,Glider Tow,Visual (VMC),Not reported,Not reported,General / other
+1137,Standing,Instructional,Visual (VMC),Not reported,Not reported,General / other
+1138,Standing,Instructional,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1139,Standing,Not reported,Instrument (IMC),Not reported,Non-scheduled,General / other
+1140,Standing,Not reported,Instrument (IMC),Not reported,Scheduled,Commercial
+1141,Standing,Not reported,Instrument (IMC),Part 121: Air Carrier,Scheduled,Commercial
+1142,Standing,Not reported,Not reported,Not reported,Non-scheduled,General / other
+1143,Standing,Not reported,Not reported,Part 121: Air Carrier,Scheduled,Commercial
+1144,Standing,Not reported,Visual (VMC),Not reported,Non-scheduled,General / other
+1145,Standing,Not reported,Visual (VMC),Not reported,Scheduled,Commercial
+1146,Standing,Not reported,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+1147,Standing,Not reported,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+1148,Standing,Other Work Use,Unknown,Not reported,Not reported,General / other
+1149,Standing,Other Work Use,Visual (VMC),Not reported,Not reported,General / other
+1150,Standing,Other Work Use,Visual (VMC),Not reported,Unknown,General / other
+1151,Standing,Other Work Use,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1152,Standing,Personal,Instrument (IMC),Not reported,Not reported,General / other
+1153,Standing,Personal,Unknown,Not reported,Not reported,General / other
+1154,Standing,Personal,Visual (VMC),Not reported,Not reported,General / other
+1155,Standing,Personal,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1156,Standing,Positioning,Instrument (IMC),Not reported,Not reported,General / other
+1157,Standing,Positioning,Instrument (IMC),Part 91: General Aviation,Scheduled,Commercial
+1158,Standing,Positioning,Visual (VMC),Not reported,Not reported,General / other
+1159,Standing,Positioning,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1160,Standing,Public Aircraft,Visual (VMC),Not reported,Not reported,General / other
+1161,Standing,Public Aircraft,Visual (VMC),Not reported,Unknown,General / other
+1162,Standing,Public Aircraft - Local,Visual (VMC),Not reported,Not reported,General / other
+1163,Standing,Public Aircraft - State,Visual (VMC),Not reported,Not reported,General / other
+1164,Standing,Skydiving,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1165,Standing,Unknown,Instrument (IMC),Not reported,Non-scheduled,General / other
+1166,Standing,Unknown,Instrument (IMC),Not reported,Scheduled,Commercial
+1167,Standing,Unknown,Instrument (IMC),Part 121: Air Carrier,Scheduled,Commercial
+1168,Standing,Unknown,Unknown,Not reported,Scheduled,Commercial
+1169,Standing,Unknown,Unknown,Part 91: General Aviation,Not reported,General / other
+1170,Standing,Unknown,Visual (VMC),Not reported,Non-scheduled,General / other
+1171,Standing,Unknown,Visual (VMC),Not reported,Not reported,General / other
+1172,Standing,Unknown,Visual (VMC),Not reported,Scheduled,Commercial
+1173,Standing,Unknown,Visual (VMC),Not reported,Unknown,General / other
+1174,Standing,Unknown,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+1175,Standing,Unknown,Visual (VMC),Part 121: Air Carrier,Unknown,Commercial
+1176,Standing,Unknown,Visual (VMC),Part 125: 20+ Pax / 6000+ lbs,Non-scheduled,General / other
+1177,Standing,Unknown,Visual (VMC),Part 133: Rotorcraft Ext. Load,Unknown,General / other
+1178,Standing,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+1179,Standing,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+1180,Standing,Unknown,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1181,Takeoff,Aerial Application,Instrument (IMC),Not reported,Not reported,General / other
+1182,Takeoff,Aerial Application,Instrument (IMC),Not reported,Unknown,General / other
+1183,Takeoff,Aerial Application,Unknown,Not reported,Unknown,General / other
+1184,Takeoff,Aerial Application,Visual (VMC),Not reported,Not reported,General / other
+1185,Takeoff,Aerial Application,Visual (VMC),Not reported,Unknown,General / other
+1186,Takeoff,Aerial Application,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+1187,Takeoff,Aerial Application,Visual (VMC),Part 137: Agricultural,Unknown,General / other
+1188,Takeoff,Aerial Observation,Instrument (IMC),Not reported,Not reported,General / other
+1189,Takeoff,Aerial Observation,Visual (VMC),Not reported,Not reported,General / other
+1190,Takeoff,Aerial Observation,Visual (VMC),Not reported,Unknown,General / other
+1191,Takeoff,Aerial Observation,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+1192,Takeoff,Aerial Observation,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1193,Takeoff,Air Race/show,Visual (VMC),Not reported,Not reported,General / other
+1194,Takeoff,Banner Tow,Visual (VMC),Not reported,Not reported,General / other
+1195,Takeoff,Banner Tow,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1196,Takeoff,Business,Instrument (IMC),Not reported,Not reported,General / other
+1197,Takeoff,Business,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+1198,Takeoff,Business,Not reported,Part 91: General Aviation,Not reported,General / other
+1199,Takeoff,Business,Unknown,Not reported,Not reported,General / other
+1200,Takeoff,Business,Visual (VMC),Not reported,Not reported,General / other
+1201,Takeoff,Business,Visual (VMC),Not reported,Unknown,General / other
+1202,Takeoff,Business,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1203,Takeoff,Executive/corporate,Instrument (IMC),Not reported,Not reported,General / other
+1204,Takeoff,Executive/corporate,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+1205,Takeoff,Executive/corporate,Visual (VMC),Not reported,Not reported,General / other
+1206,Takeoff,Executive/corporate,Visual (VMC),Not reported,Unknown,General / other
+1207,Takeoff,Executive/corporate,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1208,Takeoff,External Load,Visual (VMC),Not reported,Not reported,General / other
+1209,Takeoff,Ferry,Instrument (IMC),Not reported,Not reported,General / other
+1210,Takeoff,Ferry,Visual (VMC),Not reported,Not reported,General / other
+1211,Takeoff,Ferry,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1212,Takeoff,Firefighting,Visual (VMC),Not reported,Not reported,General / other
+1213,Takeoff,Flight Test,Visual (VMC),Not reported,Not reported,General / other
+1214,Takeoff,Flight Test,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1215,Takeoff,Glider Tow,Visual (VMC),Not reported,Not reported,General / other
+1216,Takeoff,Glider Tow,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1217,Takeoff,Instructional,Instrument (IMC),Not reported,Not reported,General / other
+1218,Takeoff,Instructional,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+1219,Takeoff,Instructional,Unknown,Not reported,Not reported,General / other
+1220,Takeoff,Instructional,Visual (VMC),Not reported,Not reported,General / other
+1221,Takeoff,Instructional,Visual (VMC),Not reported,Unknown,General / other
+1222,Takeoff,Instructional,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1223,Takeoff,Not reported,Instrument (IMC),Not reported,Non-scheduled,General / other
+1224,Takeoff,Not reported,Instrument (IMC),Not reported,Scheduled,Commercial
+1225,Takeoff,Not reported,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+1226,Takeoff,Not reported,Not reported,Not reported,Scheduled,Commercial
+1227,Takeoff,Not reported,Visual (VMC),Not reported,Non-scheduled,General / other
+1228,Takeoff,Not reported,Visual (VMC),Not reported,Not reported,General / other
+1229,Takeoff,Not reported,Visual (VMC),Not reported,Scheduled,Commercial
+1230,Takeoff,Not reported,Visual (VMC),Part 121: Air Carrier,Non-scheduled,Commercial
+1231,Takeoff,Not reported,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+1232,Takeoff,Not reported,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+1233,Takeoff,Not reported,Visual (VMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+1234,Takeoff,Other Work Use,Instrument (IMC),Not reported,Not reported,General / other
+1235,Takeoff,Other Work Use,Visual (VMC),Not reported,Not reported,General / other
+1236,Takeoff,Other Work Use,Visual (VMC),Not reported,Unknown,General / other
+1237,Takeoff,Other Work Use,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1238,Takeoff,Personal,Instrument (IMC),Not reported,Not reported,General / other
+1239,Takeoff,Personal,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+1240,Takeoff,Personal,Unknown,Not reported,Not reported,General / other
+1241,Takeoff,Personal,Unknown,Part 91: General Aviation,Not reported,General / other
+1242,Takeoff,Personal,Visual (VMC),Not reported,Not reported,General / other
+1243,Takeoff,Personal,Visual (VMC),Not reported,Unknown,General / other
+1244,Takeoff,Personal,Visual (VMC),Part 91: General Aviation,Non-scheduled,General / other
+1245,Takeoff,Personal,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1246,Takeoff,Positioning,Instrument (IMC),Not reported,Not reported,General / other
+1247,Takeoff,Positioning,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+1248,Takeoff,Positioning,Unknown,Not reported,Not reported,General / other
+1249,Takeoff,Positioning,Visual (VMC),Not reported,Not reported,General / other
+1250,Takeoff,Positioning,Visual (VMC),Not reported,Unknown,General / other
+1251,Takeoff,Positioning,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1252,Takeoff,Public Aircraft,Instrument (IMC),Not reported,Not reported,General / other
+1253,Takeoff,Public Aircraft,Instrument (IMC),Public Use,Not reported,General / other
+1254,Takeoff,Public Aircraft,Visual (VMC),Non-U.S. Non-Commercial,Not reported,Commercial
+1255,Takeoff,Public Aircraft,Visual (VMC),Not reported,Not reported,General / other
+1256,Takeoff,Public Aircraft,Visual (VMC),Not reported,Unknown,General / other
+1257,Takeoff,Public Aircraft,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1258,Takeoff,Public Aircraft - Federal,Visual (VMC),Not reported,Not reported,General / other
+1259,Takeoff,Public Aircraft - Federal,Visual (VMC),Public Use,Non-scheduled,General / other
+1260,Takeoff,Public Aircraft - Local,Visual (VMC),Not reported,Not reported,General / other
+1261,Takeoff,Public Aircraft - State,Visual (VMC),Not reported,Not reported,General / other
+1262,Takeoff,Skydiving,Visual (VMC),Not reported,Not reported,General / other
+1263,Takeoff,Skydiving,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1264,Takeoff,Unknown,Instrument (IMC),Not reported,Non-scheduled,General / other
+1265,Takeoff,Unknown,Instrument (IMC),Not reported,Not reported,General / other
+1266,Takeoff,Unknown,Instrument (IMC),Not reported,Scheduled,Commercial
+1267,Takeoff,Unknown,Instrument (IMC),Part 121: Air Carrier,Scheduled,Commercial
+1268,Takeoff,Unknown,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+1269,Takeoff,Unknown,Instrument (IMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+1270,Takeoff,Unknown,Unknown,Not reported,Non-scheduled,General / other
+1271,Takeoff,Unknown,Unknown,Not reported,Not reported,General / other
+1272,Takeoff,Unknown,Unknown,Not reported,Scheduled,Commercial
+1273,Takeoff,Unknown,Unknown,Not reported,Unknown,General / other
+1274,Takeoff,Unknown,Unknown,Part 91: General Aviation,Not reported,General / other
+1275,Takeoff,Unknown,Visual (VMC),Not reported,Non-scheduled,General / other
+1276,Takeoff,Unknown,Visual (VMC),Not reported,Not reported,General / other
+1277,Takeoff,Unknown,Visual (VMC),Not reported,Scheduled,Commercial
+1278,Takeoff,Unknown,Visual (VMC),Not reported,Unknown,General / other
+1279,Takeoff,Unknown,Visual (VMC),Part 121: Air Carrier,Non-scheduled,Commercial
+1280,Takeoff,Unknown,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+1281,Takeoff,Unknown,Visual (VMC),Part 129: Foreign,Scheduled,Commercial
+1282,Takeoff,Unknown,Visual (VMC),Part 133: Rotorcraft Ext. Load,Unknown,General / other
+1283,Takeoff,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+1284,Takeoff,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+1285,Takeoff,Unknown,Visual (VMC),Part 137: Agricultural,Unknown,General / other
+1286,Takeoff,Unknown,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1287,Taxi,Aerial Application,Visual (VMC),Not reported,Not reported,General / other
+1288,Taxi,Aerial Application,Visual (VMC),Not reported,Unknown,General / other
+1289,Taxi,Aerial Application,Visual (VMC),Part 137: Agricultural,Not reported,General / other
+1290,Taxi,Aerial Application,Visual (VMC),Part 137: Agricultural,Unknown,General / other
+1291,Taxi,Aerial Observation,Visual (VMC),Not reported,Not reported,General / other
+1292,Taxi,Aerial Observation,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1293,Taxi,Air Race/show,Visual (VMC),Not reported,Not reported,General / other
+1294,Taxi,Banner Tow,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1295,Taxi,Business,Instrument (IMC),Not reported,Not reported,General / other
+1296,Taxi,Business,Unknown,Part 91: General Aviation,Not reported,General / other
+1297,Taxi,Business,Visual (VMC),Not reported,Not reported,General / other
+1298,Taxi,Business,Visual (VMC),Not reported,Unknown,General / other
+1299,Taxi,Business,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+1300,Taxi,Business,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1301,Taxi,Executive/corporate,Instrument (IMC),Not reported,Not reported,General / other
+1302,Taxi,Executive/corporate,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+1303,Taxi,Executive/corporate,Visual (VMC),Not reported,Not reported,General / other
+1304,Taxi,Executive/corporate,Visual (VMC),Not reported,Unknown,General / other
+1305,Taxi,Executive/corporate,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1306,Taxi,Ferry,Instrument (IMC),Not reported,Not reported,General / other
+1307,Taxi,Ferry,Visual (VMC),Not reported,Not reported,General / other
+1308,Taxi,Ferry,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1309,Taxi,Flight Test,Visual (VMC),Not reported,Not reported,General / other
+1310,Taxi,Instructional,Instrument (IMC),Not reported,Not reported,General / other
+1311,Taxi,Instructional,Visual (VMC),Not reported,Not reported,General / other
+1312,Taxi,Instructional,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1313,Taxi,Not reported,Instrument (IMC),Not reported,Non-scheduled,General / other
+1314,Taxi,Not reported,Instrument (IMC),Not reported,Scheduled,Commercial
+1315,Taxi,Not reported,Instrument (IMC),Part 121: Air Carrier,Scheduled,Commercial
+1316,Taxi,Not reported,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+1317,Taxi,Not reported,Not reported,Not reported,Scheduled,Commercial
+1318,Taxi,Not reported,Visual (VMC),Not reported,Non-scheduled,General / other
+1319,Taxi,Not reported,Visual (VMC),Not reported,Scheduled,Commercial
+1320,Taxi,Not reported,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+1321,Taxi,Not reported,Visual (VMC),Part 129: Foreign,Scheduled,Commercial
+1322,Taxi,Not reported,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+1323,Taxi,Not reported,Visual (VMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+1324,Taxi,Other Work Use,Visual (VMC),Not reported,Not reported,General / other
+1325,Taxi,Other Work Use,Visual (VMC),Not reported,Unknown,General / other
+1326,Taxi,Other Work Use,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1327,Taxi,Personal,Instrument (IMC),Not reported,Not reported,General / other
+1328,Taxi,Personal,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+1329,Taxi,Personal,Unknown,Not reported,Not reported,General / other
+1330,Taxi,Personal,Visual (VMC),Not reported,Not reported,General / other
+1331,Taxi,Personal,Visual (VMC),Not reported,Unknown,General / other
+1332,Taxi,Personal,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1333,Taxi,Positioning,Instrument (IMC),Not reported,Not reported,General / other
+1334,Taxi,Positioning,Instrument (IMC),Part 129: Foreign,Scheduled,Commercial
+1335,Taxi,Positioning,Visual (VMC),Not reported,Not reported,General / other
+1336,Taxi,Positioning,Visual (VMC),Not reported,Unknown,General / other
+1337,Taxi,Positioning,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1338,Taxi,Public Aircraft,Visual (VMC),Not reported,Not reported,General / other
+1339,Taxi,Public Aircraft,Visual (VMC),Not reported,Unknown,General / other
+1340,Taxi,Public Aircraft - Federal,Visual (VMC),Not reported,Not reported,General / other
+1341,Taxi,Public Aircraft - State,Visual (VMC),Public Use,Not reported,General / other
+1342,Taxi,Unknown,Instrument (IMC),Not reported,Non-scheduled,General / other
+1343,Taxi,Unknown,Instrument (IMC),Not reported,Not reported,General / other
+1344,Taxi,Unknown,Instrument (IMC),Not reported,Scheduled,Commercial
+1345,Taxi,Unknown,Instrument (IMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+1346,Taxi,Unknown,Unknown,Not reported,Scheduled,Commercial
+1347,Taxi,Unknown,Unknown,Not reported,Unknown,General / other
+1348,Taxi,Unknown,Visual (VMC),Not reported,Non-scheduled,General / other
+1349,Taxi,Unknown,Visual (VMC),Not reported,Not reported,General / other
+1350,Taxi,Unknown,Visual (VMC),Not reported,Scheduled,Commercial
+1351,Taxi,Unknown,Visual (VMC),Part 121: Air Carrier,Scheduled,Commercial
+1352,Taxi,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+1353,Taxi,Unknown,Visual (VMC),Part 135: Air Taxi & Commuter,Scheduled,Commercial
+1354,Taxi,Unknown,Visual (VMC),Part 137: Agricultural,Unknown,General / other
+1355,Taxi,Unknown,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1356,Unknown,Aerial Application,Instrument (IMC),Not reported,Unknown,General / other
+1357,Unknown,Aerial Application,Visual (VMC),Not reported,Not reported,General / other
+1358,Unknown,Aerial Application,Visual (VMC),Not reported,Unknown,General / other
+1359,Unknown,Aerial Observation,Not reported,Not reported,Not reported,General / other
+1360,Unknown,Aerial Observation,Visual (VMC),Not reported,Not reported,General / other
+1361,Unknown,Business,Instrument (IMC),Not reported,Not reported,General / other
+1362,Unknown,Business,Unknown,Not reported,Not reported,General / other
+1363,Unknown,Business,Visual (VMC),Not reported,Not reported,General / other
+1364,Unknown,Business,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1365,Unknown,Executive/corporate,Visual (VMC),Not reported,Not reported,General / other
+1366,Unknown,Ferry,Instrument (IMC),Not reported,Not reported,General / other
+1367,Unknown,Ferry,Not reported,Not reported,Not reported,General / other
+1368,Unknown,Ferry,Unknown,Not reported,Not reported,General / other
+1369,Unknown,Ferry,Visual (VMC),Not reported,Not reported,General / other
+1370,Unknown,Ferry,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1371,Unknown,Flight Test,Visual (VMC),Not reported,Not reported,General / other
+1372,Unknown,Instructional,Unknown,Not reported,Not reported,General / other
+1373,Unknown,Instructional,Visual (VMC),Not reported,Not reported,General / other
+1374,Unknown,Instructional,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1375,Unknown,Not reported,Not reported,Unknown,Non-scheduled,General / other
+1376,Unknown,Not reported,Not reported,Unknown,Not reported,General / other
+1377,Unknown,Not reported,Visual (VMC),Not reported,Non-scheduled,General / other
+1378,Unknown,Other Work Use,Visual (VMC),Not reported,Not reported,General / other
+1379,Unknown,Other Work Use,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1380,Unknown,Personal,Instrument (IMC),Not reported,Not reported,General / other
+1381,Unknown,Personal,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+1382,Unknown,Personal,Not reported,Not reported,Not reported,General / other
+1383,Unknown,Personal,Not reported,Part 91: General Aviation,Not reported,General / other
+1384,Unknown,Personal,Unknown,Not reported,Not reported,General / other
+1385,Unknown,Personal,Unknown,Part 91: General Aviation,Not reported,General / other
+1386,Unknown,Personal,Visual (VMC),Not reported,Not reported,General / other
+1387,Unknown,Personal,Visual (VMC),Not reported,Unknown,General / other
+1388,Unknown,Personal,Visual (VMC),Part 91: General Aviation,Not reported,General / other
+1389,Unknown,Positioning,Instrument (IMC),Not reported,Not reported,General / other
+1390,Unknown,Positioning,Unknown,Not reported,Not reported,General / other
+1391,Unknown,Positioning,Visual (VMC),Not reported,Not reported,General / other
+1392,Unknown,Public Aircraft,Unknown,Not reported,Unknown,General / other
+1393,Unknown,Public Aircraft,Visual (VMC),Not reported,Not reported,General / other
+1394,Unknown,Public Aircraft,Visual (VMC),Not reported,Unknown,General / other
+1395,Unknown,Unknown,Instrument (IMC),Not reported,Non-scheduled,General / other
+1396,Unknown,Unknown,Instrument (IMC),Not reported,Not reported,General / other
+1397,Unknown,Unknown,Instrument (IMC),Not reported,Unknown,General / other
+1398,Unknown,Unknown,Instrument (IMC),Part 91: General Aviation,Not reported,General / other
+1399,Unknown,Unknown,Not reported,Not reported,Not reported,General / other
+1400,Unknown,Unknown,Unknown,Not reported,Non-scheduled,General / other
+1401,Unknown,Unknown,Unknown,Not reported,Not reported,General / other
+1402,Unknown,Unknown,Unknown,Not reported,Scheduled,Commercial
+1403,Unknown,Unknown,Unknown,Part 135: Air Taxi & Commuter,Non-scheduled,Commercial
+1404,Unknown,Unknown,Unknown,Part 91: General Aviation,Not reported,General / other
+1405,Unknown,Unknown,Visual (VMC),Not reported,Non-scheduled,General / other
+1406,Unknown,Unknown,Visual (VMC),Not reported,Not reported,General / other
+1407,Unknown,Unknown,Visual (VMC),Not reported,Scheduled,Commercial
+1408,Unknown,Unknown,Visual (VMC),Not reported,Unknown,General / other
+1409,Unknown,Unknown,Visual (VMC),Part 91: General Aviation,Not reported,General / other

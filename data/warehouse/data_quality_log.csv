@@ -1,0 +1,22 @@
+step,column,rows,action
+trim,location,267,whitespace/control chars removed
+trim,air_carrier,1,whitespace/control chars removed
+trim,report_status,5715,whitespace/control chars removed
+case,make,21874,title-cased (merges spelling variants)
+case,model,2605,upper-cased (merges spelling variants)
+case,location,84596,title-cased (merges spelling variants)
+case,airport_code,211,upper-cased (merges spelling variants)
+case,registration,104,upper-cased (merges spelling variants)
+value_map,aircraft_category,10,codes/synonyms mapped to standard labels
+value_map,aircraft_damage,119,codes/synonyms mapped to standard labels
+value_map,amateur_built,88787,codes/synonyms mapped to standard labels
+value_map,engine_type,5,codes/synonyms mapped to standard labels
+value_map,far_description,24462,codes/synonyms mapped to standard labels
+value_map,schedule,12582,codes/synonyms mapped to standard labels
+value_map,weather_condition,84397,codes/synonyms mapped to standard labels
+domain,report_status,18596,out-of-domain -> 'Narrative text in status field'
+coordinate,latitude,0,unparseable coordinate -> null
+coordinate,longitude,0,unparseable coordinate -> null
+date,event_date,0,unparseable dates (parse rate 100.00%)
+date,publication_date,0,unparseable dates (parse rate 100.00%)
+filter,event_date,7,before 1982 excluded
