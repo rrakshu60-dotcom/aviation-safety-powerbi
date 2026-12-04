@@ -40,14 +40,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "text": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Headline'"
+                  "Value": "false"
                 }
               }
             }
@@ -60,7 +53,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'Headline (card)'"
+                  "Value": "'Heading: Headline – Weather'"
                 }
               }
             }
@@ -75,7 +68,20 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "labels": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "14D"
                 }
               }
             }

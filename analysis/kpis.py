@@ -1,5 +1,5 @@
 """Independent pandas implementation of the DAX KPI definitions (used for reconciliation, previews,
-auto-generated insights and tests). Reads whatever the warehouse contains — no fixed years or labels."""
+the insights report and tests). Reads whatever the warehouse contains — no fixed years or labels."""
 from __future__ import annotations
 
 from pathlib import Path

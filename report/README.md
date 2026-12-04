@@ -1,6 +1,6 @@
 # Power BI report: `AviationSafety.pbip`
 
-A complete **Power BI Project**: semantic model, Power Query, 41 library measures plus 2 parameter measures,
+A complete **Power BI Project**: semantic model, Power Query, 42 library measures plus 2 parameter measures,
 5 report pages plus a drill-through page, and the theme. A `.pbip` is Power BI Desktop's text-based, git-friendly
 project format. It opens like a `.pbix`, and **File → Save as** turns it into a `.pbix` whenever you need a single file.
 

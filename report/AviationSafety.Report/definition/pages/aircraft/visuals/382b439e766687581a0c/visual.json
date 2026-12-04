@@ -37,11 +37,11 @@
                       "Entity": "_Measures"
                     }
                   },
-                  "Property": "Accidents"
+                  "Property": "Accidents (min sample)"
                 }
               },
-              "queryRef": "_Measures.Accidents",
-              "nativeQueryRef": "Accidents"
+              "queryRef": "_Measures.Accidents (min sample)",
+              "nativeQueryRef": "Accidents (min sample)"
             },
             {
               "field": {
@@ -51,11 +51,11 @@
                       "Entity": "_Measures"
                     }
                   },
-                  "Property": "Fatal Accident Rate %"
+                  "Property": "Fatal Accident Rate % (min sample)"
                 }
               },
-              "queryRef": "_Measures.Fatal Accident Rate %",
-              "nativeQueryRef": "Fatal Accident Rate %"
+              "queryRef": "_Measures.Fatal Accident Rate % (min sample)",
+              "nativeQueryRef": "Fatal Accident Rate % (min sample)"
             },
             {
               "field": {
@@ -87,6 +87,24 @@
             }
           ]
         }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "Make Rank (Accidents)"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": false
       }
     },
     "visualContainerObjects": {

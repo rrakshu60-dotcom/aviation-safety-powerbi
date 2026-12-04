@@ -209,7 +209,9 @@ RETURN
 
 Top N Filter (Accidents) =
 VAR N = SELECTEDVALUE ( 'Top N'[Top N], 10 )
-RETURN IF ( [Make Rank (Accidents)] <= N, 1, 0 )
+VAR r = [Make Rank (Accidents)]
+// a blank rank (below the Min Accidents threshold) would pass "<= N", so test for it first
+RETURN IF ( NOT ISBLANK ( r ) && r <= N, 1, 0 )
 
 Phase Share of Fatal Accidents % =
 DIVIDE ( [Fatal Accidents], CALCULATE ( [Fatal Accidents], ALLSELECTED ( DimFlightContext[phase_of_flight] ) ) )
@@ -219,6 +221,11 @@ DIVIDE ( [Fatal Accidents], CALCULATE ( [Fatal Accidents], ALLSELECTED ( DimFlig
 Accidents (Top N makes) =
 // Bar-chart helper: returns accidents only for manufacturers inside the Top N (blank rows drop out of the visual)
 IF ( [Top N Filter (Accidents)] = 1, [Accidents] )
+// Format: #,0
+
+Accidents (min sample) =
+// Accidents shown only for groups with at least 'Min Accidents' accidents; the ranking table uses it so small makes drop out
+IF ( [Accidents] >= SELECTEDVALUE ( 'Min Accidents'[Min Accidents], 100 ), [Accidents] )
 // Format: #,0
 
 Fatal Accident Rate % (min sample) =

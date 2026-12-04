@@ -640,7 +640,7 @@
             "name": "Min Accidents",
             "dataType": "int64",
             "type": "calculatedTableColumn",
-            "isNameInferred": true,
+            "isNameInferred": false,
             "isDataTypeInferred": true,
             "sourceColumn": "[Value]",
             "summarizeBy": "none",
@@ -672,7 +672,7 @@
             "name": "Top N",
             "dataType": "int64",
             "type": "calculatedTableColumn",
-            "isNameInferred": true,
+            "isNameInferred": false,
             "isDataTypeInferred": true,
             "sourceColumn": "[Value]",
             "summarizeBy": "none",
@@ -995,7 +995,9 @@
             "name": "Top N Filter (Accidents)",
             "expression": [
               "VAR N = SELECTEDVALUE ( 'Top N'[Top N], 10 )",
-              "RETURN IF ( [Make Rank (Accidents)] <= N, 1, 0 )"
+              "VAR r = [Make Rank (Accidents)]",
+              "// a blank rank (below the Min Accidents threshold) would pass \"<= N\", so test for it first",
+              "RETURN IF ( NOT ISBLANK ( r ) && r <= N, 1, 0 )"
             ],
             "displayFolder": "6 Ranking"
           },
@@ -1010,6 +1012,15 @@
             "expression": [
               "// Bar-chart helper: returns accidents only for manufacturers inside the Top N (blank rows drop out of the visual)",
               "IF ( [Top N Filter (Accidents)] = 1, [Accidents] )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "6 Ranking"
+          },
+          {
+            "name": "Accidents (min sample)",
+            "expression": [
+              "// Accidents shown only for groups with at least 'Min Accidents' accidents; the ranking table uses it so small makes drop out",
+              "IF ( [Accidents] >= SELECTEDVALUE ( 'Min Accidents'[Min Accidents], 100 ), [Accidents] )"
             ],
             "formatString": "#,0",
             "displayFolder": "6 Ranking"

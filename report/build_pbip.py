@@ -163,7 +163,9 @@ def build_model() -> dict:
     for name, lo, hi, step, default in WHAT_IF:
         tables.append({
             "name": name,
-            "columns": [{"name": name, "dataType": "int64", "type": "calculatedTableColumn", "isNameInferred": True,
+            # isNameInferred must be False: GENERATESERIES names its column [Value], and an inferred name would
+            # replace the column name the measures and slicers refer to
+            "columns": [{"name": name, "dataType": "int64", "type": "calculatedTableColumn", "isNameInferred": False,
                          "isDataTypeInferred": True, "sourceColumn": "[Value]", "summarizeBy": "none", "formatString": "0"}],
             "partitions": [{"name": name, "mode": "import",
                             "source": {"type": "calculated", "expression": f"GENERATESERIES({lo}, {hi}, {step})"}}],
@@ -289,20 +291,24 @@ def bar(page, idx, pos, cat, val, title, alt, colour_measure=None, title_measure
 
 
 def slicer(page, idx, pos, field, title, mode="Dropdown", single=False):
-    objects = {"data": [{"properties": {"mode": lit(mode)}}]}
+    # the slicer's own header repeats the raw column name; the visual title carries the readable label instead
+    objects = {"data": [{"properties": {"mode": lit(mode)}}], "header": [{"properties": {"show": lit(False)}}]}
     if single:
         objects["selection"] = [{"properties": {"singleSelect": lit(True)}}]
     return visual(page, idx, "slicer", pos, {"Values": [field]}, title, f"Slicer: {title}", objects=objects)
 
 
-def table(page, idx, pos, fields, title, alt):
-    return visual(page, idx, "tableEx", pos, {"Values": fields}, title, alt)
+def table(page, idx, pos, fields, title, alt, sort=None):
+    return visual(page, idx, "tableEx", pos, {"Values": fields}, title, alt, sort=sort)
 
 
-def textbox_title(page, idx, pos, measure_name):
-    """Card bound to a text measure, used as a computed page heading."""
-    return visual(page, idx, "card", pos, {"Values": [mea(measure_name)]}, measure_name, f"Heading: {measure_name}",
-                  objects={"categoryLabels": [{"properties": {"show": lit(False)}}]})
+def textbox_title(page, idx, pos, measure_name, font_size=20):
+    """Card bound to a text measure, used as a computed page heading (no visual title, no category label)."""
+    v = visual(page, idx, "card", pos, {"Values": [mea(measure_name)]}, measure_name, f"Heading: {measure_name}",
+               objects={"categoryLabels": [{"properties": {"show": lit(False)}}],
+                        "labels": [{"properties": {"fontSize": lit(font_size)}}]})
+    v["visual"]["visualContainerObjects"]["title"] = [{"properties": {"show": lit(False)}}]
+    return v
 
 
 # --------------------------------------------------------------------------- pages
@@ -318,10 +324,10 @@ def build_pages():
     p = "overview"
     kpis = [("Accidents", "Accidents"), ("Fatal Accidents", "Fatal accidents"), ("Fatalities", "Fatalities"),
             ("Fatal Accident Rate %", "Fatal accident rate"), ("Aircraft Destroyed %", "Aircraft destroyed")]
-    vs = [textbox_title(p, 1, (16, 8, 560, 56), "Title – Window"),
-          slicer(p, 2, (592, 8, 220, 56), col("DimDate", "year"), "Year", mode="Between"),
-          slicer(p, 3, (824, 8, 220, 56), col("DimAircraft", "aircraft_category"), "Aircraft category"),
-          slicer(p, 4, (1056, 8, 208, 56), col("DimLocation", "country"), "Country")]
+    vs = [textbox_title(p, 1, (16, 8, 560, 64), "Title – Window"),
+          slicer(p, 2, (592, 8, 220, 64), col("DimDate", "year"), "Year", mode="Between"),
+          slicer(p, 3, (824, 8, 220, 64), col("DimAircraft", "aircraft_category"), "Aircraft category"),
+          slicer(p, 4, (1056, 8, 208, 64), col("DimLocation", "country"), "Country")]
     for i, (m, label) in enumerate(kpis):
         vs.append(card(p, 10 + i, (16 + i * 251, 76, 239, 96), m, label))
     vs.append(card(p, 15, (16, 180, 300, 60), "Fatal Rate Status", "Fatal rate vs target"))
@@ -337,7 +343,7 @@ def build_pages():
     # 2 Risk factors -------------------------------------------------------------
     p = "risk_factors"
     rate = mea("Fatal Accident Rate % (min sample)")
-    vs = [card(p, 1, (16, 8, 940, 72), "Headline – Weather", "Headline"),
+    vs = [textbox_title(p, 1, (16, 8, 940, 72), "Headline – Weather", font_size=14),
           slicer(p, 2, (968, 8, 296, 72), col("Min Accidents", "Min Accidents"), "Minimum accidents per group", single=True),
           bar(p, 3, (16, 92, 410, 612), col("DimFlightContext", "phase_of_flight"), rate,
               "Fatal accident rate by phase of flight", "Bar chart of fatal accident rate by phase of flight",
@@ -352,22 +358,24 @@ def build_pages():
 
     # 3 Aircraft -----------------------------------------------------------------
     p = "aircraft"
-    vs = [slicer(p, 1, (16, 8, 240, 56), col("Top N", "Top N"), "Top N manufacturers", single=True),
-          slicer(p, 2, (268, 8, 240, 56), col("Min Accidents", "Min Accidents"), "Minimum accidents", single=True),
-          slicer(p, 3, (520, 8, 240, 56), col("DimAircraft", "aircraft_category"), "Aircraft category"),
+    vs = [slicer(p, 1, (16, 8, 240, 64), col("Top N", "Top N"), "Top N manufacturers", single=True),
+          slicer(p, 2, (268, 8, 240, 64), col("Min Accidents", "Min Accidents"), "Minimum accidents", single=True),
+          slicer(p, 3, (520, 8, 240, 64), col("DimAircraft", "aircraft_category"), "Aircraft category"),
           bar(p, 4, (16, 76, 620, 628), col("DimAircraft", "make"), mea("Accidents (Top N makes)"),
               "Top manufacturers by accidents", "Bar chart of the top manufacturers by number of accidents"),
-          table(p, 5, (644, 76, 620, 380), [col("DimAircraft", "make"), mea("Accidents"), mea("Fatal Accident Rate %"),
+          table(p, 5, (644, 76, 620, 380), [col("DimAircraft", "make"), mea("Accidents (min sample)"),
+                                             mea("Fatal Accident Rate % (min sample)"),
                                              mea("Make Rank (Accidents)"), mea("Make Rank (Fatal Rate)")],
-                "Manufacturer ranking", "Table of manufacturers with accidents, fatal rate and ranks"),
+                "Manufacturer ranking", "Table of manufacturers with accidents, fatal rate and ranks",
+                sort=(mea("Make Rank (Accidents)"), "Ascending")),
           bar(p, 6, (644, 464, 620, 240), col("DimAircraft", "engine_type"), mea("Fatal Accident Rate % (min sample)"),
               "Fatal accident rate by engine type", "Bar chart of fatal accident rate by engine type")]
     page(p, "Aircraft", vs)
 
     # 4 Geography ----------------------------------------------------------------
     p = "geography"
-    vs = [slicer(p, 1, (16, 8, 300, 56), col("DimLocation", "domestic_flag"), "Domestic / international"),
-          card(p, 2, (328, 8, 260, 56), "Coordinates Coverage %", "Events with coordinates"),
+    vs = [slicer(p, 1, (16, 8, 300, 64), col("DimLocation", "domestic_flag"), "Domestic / international"),
+          card(p, 2, (328, 8, 260, 64), "Coordinates Coverage %", "Events with coordinates"),
           visual(p, 3, "scatterChart", (16, 76, 760, 628),
                  {"Category": [col("DimLocation", "state_code")], "X": [mea("Avg Longitude")],
                   "Y": [mea("Avg Latitude")], "Size": [mea("Accidents")]},

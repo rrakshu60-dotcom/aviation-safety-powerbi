@@ -6,7 +6,7 @@
     "y": 8,
     "z": 2000,
     "width": 240,
-    "height": 56,
+    "height": 64,
     "tabOrder": 2000
   },
   "visual": {
@@ -76,6 +76,19 @@
               "expr": {
                 "Literal": {
                   "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "header": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
