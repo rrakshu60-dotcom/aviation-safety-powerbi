@@ -4,6 +4,9 @@ A complete **Power BI Project**: semantic model, Power Query, 42 library measure
 5 report pages plus a drill-through page, and the theme. A `.pbip` is Power BI Desktop's text-based, git-friendly
 project format. It opens like a `.pbix`, and **File → Save as** turns it into a `.pbix` whenever you need a single file.
 
+**Just want to look at it?** Open [`AviationSafety.pbix`](AviationSafety.pbix): a single-file copy with the data
+already loaded, so no parameter or refresh is needed.
+
 ## Open it (about 2 minutes)
 1. Run the ETL once so `data/warehouse/*.csv` exists. The CSVs are committed, so this is only needed for new data:
    `python run_all.py`.

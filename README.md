@@ -69,7 +69,7 @@ python -m pytest -q
 
 Kaggle credentials go in `~/.kaggle/kaggle.json` or the `KAGGLE_USERNAME` and `KAGGLE_KEY` environment variables.
 
-To open the report, open `report/AviationSafety.pbip` in Power BI Desktop. Then set the `ProjectFolder` parameter to your clone's folder (Transform data, Edit parameters) and click Refresh. [`report/README.md`](report/README.md) has the details.
+To view the report, open `report/AviationSafety.pbix` in Power BI Desktop; the data is already loaded. To work on it, open `report/AviationSafety.pbip` instead, then set the `ProjectFolder` parameter to your clone's folder (Transform data, Edit parameters) and click Refresh. [`report/README.md`](report/README.md) has the details.
 
 ## Repository layout
 
@@ -79,7 +79,7 @@ etl/         extract, conform and load into the warehouse
 sql/         star schema and data-quality checks
 powerquery/  M scripts
 dax/         measures.dax
-report/      AviationSafety.pbip and the script that builds it
+report/      AviationSafety.pbip, AviationSafety.pbix and the script that builds them
 analysis/    pandas KPI calculation and the insights report
 preview/     static page previews drawn with matplotlib
 docs/        requirements, data model, dashboard design, build guide, runbook, insights
